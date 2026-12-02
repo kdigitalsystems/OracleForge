@@ -1,6 +1,6 @@
 {
     "date": "2026-12-01",
-    "generated_at": "2026-12-01T22:06:53",
+    "generated_at": "2026-12-02T12:24:32",
     "config": {
         "min_upside_pct": 1.5,
         "min_range_width_pct": 0.5,
@@ -10,10 +10,10 @@
         "max_consensus_cv": 0.1
     },
     "summary": {
-        "total": 150,
-        "active": 67,
-        "skip": 76,
-        "stale": 7
+        "total": 155,
+        "active": 70,
+        "skip": 77,
+        "stale": 8
     },
     "active": [
         {
@@ -91,6 +91,17 @@
             "sell_high": 104.91,
             "upside_pct": 5.46,
             "consensus_cv": 0.0216,
+            "signal": "ACTIVE"
+        },
+        {
+            "ticker": "BBWI",
+            "close": 18.37,
+            "buy_low": 18.16,
+            "buy_high": 18.33,
+            "sell_low": 19.26,
+            "sell_high": 19.55,
+            "upside_pct": 5.07,
+            "consensus_cv": 0.013,
             "signal": "ACTIVE"
         },
         {
@@ -413,6 +424,17 @@
             "signal": "ACTIVE"
         },
         {
+            "ticker": "ARKK",
+            "close": 74.48,
+            "buy_low": 72.83,
+            "buy_high": 73.0,
+            "sell_low": 74.82,
+            "sell_high": 75.56,
+            "upside_pct": 2.49,
+            "consensus_cv": 0.0043,
+            "signal": "ACTIVE"
+        },
+        {
             "ticker": "IEMG",
             "close": 73.61,
             "buy_low": 70.71,
@@ -586,6 +608,17 @@
             "sell_high": 307.36,
             "upside_pct": 1.89,
             "consensus_cv": 0.0017,
+            "signal": "ACTIVE"
+        },
+        {
+            "ticker": "KGC",
+            "close": 19.7,
+            "buy_low": 19.35,
+            "buy_high": 19.61,
+            "sell_low": 19.98,
+            "sell_high": 20.14,
+            "upside_pct": 1.89,
+            "consensus_cv": 0.0102,
             "signal": "ACTIVE"
         },
         {
@@ -1590,6 +1623,17 @@
             "upside_pct": null,
             "consensus_cv": null,
             "signal": "SKIP"
+        },
+        {
+            "ticker": "CPNG",
+            "close": 16.43,
+            "buy_low": null,
+            "buy_high": null,
+            "sell_low": null,
+            "sell_high": null,
+            "upside_pct": null,
+            "consensus_cv": null,
+            "signal": "SKIP"
         }
     ],
     "stale": [
@@ -1668,6 +1712,17 @@
             "sell_high": 132.24,
             "upside_pct": null,
             "consensus_cv": 0.0019,
+            "signal": "STALE"
+        },
+        {
+            "ticker": "NU",
+            "close": 12.56,
+            "buy_low": 11.99,
+            "buy_high": 12.26,
+            "sell_low": 12.49,
+            "sell_high": 12.93,
+            "upside_pct": null,
+            "consensus_cv": 0.0228,
             "signal": "STALE"
         }
     ]
