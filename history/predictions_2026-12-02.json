@@ -1,0 +1,2752 @@
+{
+    "XLE": {
+        "close": 63.62,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 62.5,
+                "buy_high": 63.1,
+                "sell_low": 64.0,
+                "sell_high": 64.8,
+                "rationale": "Considering recent price action and technical indicators, a buy range near support and sell range near resistance is recommended."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 62.92,
+                "buy_high": 63.0,
+                "sell_low": 64.0,
+                "sell_high": 64.58,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance with positive sector momentum."
+            }
+        },
+        "consensus": {
+            "buy_low": 62.72,
+            "buy_high": 63.05,
+            "sell_low": 64.0,
+            "sell_high": 64.68,
+            "consensus_cv": 0.0008
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 1.51
+    },
+    "IBIT": {
+        "close": 33.72,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 32.67,
+                "buy_high": 33.01,
+                "sell_low": 34.0,
+                "sell_high": 34.66,
+                "rationale": "Given the oversold RSI and recent support levels, a potential bounce is likely near current prices with resistance around previous high."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 32.94,
+                "buy_high": 33.5,
+                "sell_low": 34.0,
+                "sell_high": 34.5,
+                "rationale": "Oversold RSI (29.7) and proximity to 10-day support ($32.94) suggest a potential bounce, with resistance near the 10-day high ($36.35) calibrated to $34.50."
+            }
+        },
+        "consensus": {
+            "buy_low": 32.81,
+            "buy_high": 33.27,
+            "sell_low": 34.0,
+            "sell_high": 34.58,
+            "consensus_cv": 0.0074
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.19
+    },
+    "LQD": {
+        "close": 102.91,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 102.7,
+                "buy_high": 102.91,
+                "sell_low": 103.15,
+                "sell_high": 103.4,
+                "rationale": "Current price near support with low RSI indicating potential for a bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 101.36,
+                "buy_high": 102.39,
+                "sell_low": 104.45,
+                "sell_high": 105.48,
+                "rationale": "Fallback range (model output unparseable)",
+                "fallback": true
+            }
+        },
+        "consensus": null,
+        "signal": "SKIP",
+        "upside_pct": null
+    },
+    "HYG": {
+        "close": 76.31,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 76.12,
+                "buy_high": 76.25,
+                "sell_low": 76.4,
+                "sell_high": 76.55,
+                "rationale": "Current price near support and oversold conditions suggest a potential bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 76.16,
+                "buy_high": 76.31,
+                "sell_low": 76.63,
+                "sell_high": 76.89,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance and 20-day SMA, considering oversold conditions and positive sentiment for dividend ETFs."
+            }
+        },
+        "consensus": {
+            "buy_low": 76.14,
+            "buy_high": 76.28,
+            "sell_low": 76.52,
+            "sell_high": 76.73,
+            "consensus_cv": 0.0015
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.31
+    },
+    "RKT": {
+        "close": 15.57,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 14.55,
+                "buy_high": 15.07,
+                "sell_low": 15.6,
+                "sell_high": 16.02,
+                "rationale": "Current price is near overbought levels with strong volume, suggesting a potential pullback before further advance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 14.08,
+                "buy_high": 15.0,
+                "sell_low": 15.7,
+                "sell_high": 16.02,
+                "rationale": "Support near 10-day low, resistance near 10-day high, overbought conditions"
+            }
+        },
+        "consensus": {
+            "buy_low": 14.3,
+            "buy_high": 15.03,
+            "sell_low": 15.65,
+            "sell_high": 16.02,
+            "consensus_cv": 0.0032
+        },
+        "signal": "SKIP",
+        "upside_pct": 4.13
+    },
+    "EWZ": {
+        "close": 32.21,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 31.5,
+                "buy_high": 32.0,
+                "sell_low": 32.75,
+                "sell_high": 33.5,
+                "rationale": "Current price is near support and below resistance, indicating a potential buying opportunity with room for upward movement."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 31.36,
+                "buy_high": 32.21,
+                "sell_low": 33.89,
+                "sell_high": 34.5,
+                "rationale": "Buy near 20-day SMA support and sell near 10-day high resistance, with Bollinger %B suggesting upward momentum."
+            }
+        },
+        "consensus": {
+            "buy_low": 31.43,
+            "buy_high": 32.11,
+            "sell_low": 33.35,
+            "sell_high": 34.03,
+            "consensus_cv": 0.0171
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 3.86
+    },
+    "XLF": {
+        "close": 57.21,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 56.83,
+                "buy_high": 57.0,
+                "sell_low": 57.4,
+                "sell_high": 57.56,
+                "rationale": "Given the recent price action and technical indicators, a long position is warranted near support with an eye on resistance for taking profits."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 55.6,
+                "buy_high": 57.0,
+                "sell_low": 57.5,
+                "sell_high": 58.0,
+                "rationale": "Buy near 10-day low support ($55.64) and below 10-day high resistance ($57.18), sell above resistance near $57.50-58.00 due to slightly overbought RSI (55) and recent loss."
+            }
+        },
+        "consensus": {
+            "buy_low": 56.18,
+            "buy_high": 57.0,
+            "sell_low": 57.45,
+            "sell_high": 57.79,
+            "consensus_cv": 0.0009
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.79
+    },
+    "VALE": {
+        "close": 10.2,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 9.8,
+                "buy_high": 10.04,
+                "sell_low": 10.25,
+                "sell_high": 10.5,
+                "rationale": "Current price near support with positive momentum but approaching resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 9.8,
+                "buy_high": 10.25,
+                "sell_low": 10.3,
+                "sell_high": 10.35,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance in consolidation pattern."
+            }
+        },
+        "consensus": {
+            "buy_low": 9.8,
+            "buy_high": 10.15,
+            "sell_low": 10.28,
+            "sell_high": 10.42,
+            "consensus_cv": 0.0103
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.28
+    },
+    "BAC": {
+        "close": 48.51,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 47.8,
+                "buy_high": 48.51,
+                "sell_low": 49.2,
+                "sell_high": 50.0,
+                "rationale": "Given the recent price action and technical indicators, a long position is favorable near support with an eye on resistance for taking profits."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 48.9,
+                "buy_high": 49.0,
+                "sell_low": 49.1,
+                "sell_high": 49.3,
+                "rationale": "Buy near 10-day low support, sell near 10-day high and 20-day SMA resistance."
+            }
+        },
+        "consensus": {
+            "buy_low": 48.38,
+            "buy_high": 48.77,
+            "sell_low": 49.15,
+            "sell_high": 49.63,
+            "consensus_cv": 0.005
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.78
+    },
+    "EEM": {
+        "close": 59.98,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 58.2,
+                "buy_high": 59.0,
+                "sell_low": 60.3,
+                "sell_high": 61.0,
+                "rationale": "Considering recent losses and technical indicators, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 59.0,
+                "buy_high": 60.0,
+                "sell_low": 60.5,
+                "sell_high": 60.5,
+                "rationale": "Buy below $60.00 near 10-day support, sell near $60.50 resistance level with neutral RSI."
+            }
+        },
+        "consensus": {
+            "buy_low": 58.62,
+            "buy_high": 59.53,
+            "sell_low": 60.41,
+            "sell_high": 60.74,
+            "consensus_cv": 0.0084
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.48
+    },
+    "T": {
+        "close": 23.06,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 22.59,
+                "buy_high": 23.06,
+                "sell_low": 23.1,
+                "sell_high": 23.4,
+                "rationale": "Considering the overbought RSI and price near upper Bollinger band, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 23.0,
+                "buy_high": 23.1,
+                "sell_low": 23.15,
+                "sell_high": 23.25,
+                "rationale": "Overbought conditions (RSI 69.1, Bollinger %B 0.87) suggest potential pullback to support near $23.00, with resistance near $23.25."
+            }
+        },
+        "consensus": {
+            "buy_low": 22.81,
+            "buy_high": 23.08,
+            "sell_low": 23.13,
+            "sell_high": 23.32,
+            "consensus_cv": 0.0011
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.22
+    },
+    "KWEB": {
+        "close": 21.75,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 21.5,
+                "buy_high": 21.75,
+                "sell_low": 21.8,
+                "sell_high": 22.0,
+                "rationale": "Considering recent losses and technical indicators, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 20.33,
+                "buy_high": 20.99,
+                "sell_low": 21.24,
+                "sell_high": 21.75,
+                "rationale": "Buy near 10-day low and 20-day SMA support; sell near 10-day high resistance, considering positive news catalysts and recent losses indicating profit-taking."
+            }
+        },
+        "consensus": {
+            "buy_low": 20.88,
+            "buy_high": 21.35,
+            "sell_low": 21.5,
+            "sell_high": 21.87,
+            "consensus_cv": 0.0178
+        },
+        "signal": "STALE",
+        "upside_pct": null
+    },
+    "NFLX": {
+        "close": 60.22,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 59.34,
+                "buy_high": 60.21,
+                "sell_low": 60.23,
+                "sell_high": 61.87,
+                "rationale": "Current price near support with positive technical indicators suggesting a potential upward move."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 59.0,
+                "buy_high": 59.5,
+                "sell_low": 60.5,
+                "sell_high": 61.0,
+                "rationale": "Price near 10-day support and resistance levels with neutral RSI, suggesting potential consolidation or reversal near current levels."
+            }
+        },
+        "consensus": {
+            "buy_low": 59.16,
+            "buy_high": 59.84,
+            "sell_low": 60.37,
+            "sell_high": 61.41,
+            "consensus_cv": 0.0059
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.89
+    },
+    "AAL": {
+        "close": 12.44,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 12.3,
+                "buy_high": 12.44,
+                "sell_low": 12.65,
+                "sell_high": 12.8,
+                "rationale": "Price is near support and showing signs of a potential bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 11.8,
+                "buy_high": 11.95,
+                "sell_low": 13.25,
+                "sell_high": 13.35,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance with Bollinger %B indicating oversold conditions."
+            }
+        },
+        "consensus": {
+            "buy_low": 12.04,
+            "buy_high": 12.18,
+            "sell_low": 12.97,
+            "sell_high": 13.09,
+            "consensus_cv": 0.0231
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 6.49
+    },
+    "F": {
+        "close": 11.47,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 11.2,
+                "buy_high": 11.47,
+                "sell_low": 11.65,
+                "sell_high": 11.9,
+                "rationale": "Current price near support with elevated volume indicating strong interest."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 11.3,
+                "buy_high": 11.41,
+                "sell_low": 11.64,
+                "sell_high": 11.76,
+                "rationale": "Fallback range (model output unparseable)",
+                "fallback": true
+            }
+        },
+        "consensus": null,
+        "signal": "SKIP",
+        "upside_pct": null
+    },
+    "KRE": {
+        "close": 68.45,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 68.0,
+                "buy_high": 68.45,
+                "sell_low": 69.2,
+                "sell_high": 70.0,
+                "rationale": "Price is near support and oversold, offering a potential buying opportunity with resistance at recent highs."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 68.3,
+                "buy_high": 68.5,
+                "sell_low": 70.0,
+                "sell_high": 70.5,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance, considering oversold conditions and recent bank news."
+            }
+        },
+        "consensus": {
+            "buy_low": 68.16,
+            "buy_high": 68.45,
+            "sell_low": 69.62,
+            "sell_high": 70.26,
+            "consensus_cv": 0.0057,
+            "buy_high_model": 68.48
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 1.66
+    },
+    "SOFI": {
+        "close": 13.77,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 13.24,
+                "buy_high": 13.59,
+                "sell_low": 13.83,
+                "sell_high": 14.06,
+                "rationale": "Considering recent price action and technical indicators, the optimal entry is near support with a take profit target at resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 13.08,
+                "buy_high": 13.54,
+                "sell_low": 14.06,
+                "sell_high": 14.37,
+                "rationale": "Price near 10-day low support, resistance near 20-day SMA, neutral RSI suggests potential reversal."
+            }
+        },
+        "consensus": {
+            "buy_low": 13.16,
+            "buy_high": 13.56,
+            "sell_low": 13.95,
+            "sell_high": 14.22,
+            "consensus_cv": 0.0082
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.88
+    },
+    "XLP": {
+        "close": 91.66,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 90.29,
+                "buy_high": 91.2,
+                "sell_low": 93.03,
+                "sell_high": 93.95,
+                "rationale": "Fallback range (model output unparseable)",
+                "fallback": true
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 90.87,
+                "buy_high": 91.66,
+                "sell_low": 92.9,
+                "sell_high": 93.5,
+                "rationale": "Buy near 10-day low support ($90.87) and sell near 10-day high resistance ($92.90), leveraging sector strength and current price proximity to key levels."
+            }
+        },
+        "consensus": null,
+        "signal": "SKIP",
+        "upside_pct": null
+    },
+    "AMZN": {
+        "close": 262.57,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 258.13,
+                "buy_high": 260.7,
+                "sell_low": 264.0,
+                "sell_high": 266.95,
+                "rationale": "Considering recent price action and technical indicators, a long position is favorable near the support level with an aim to take profit closer to resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 235.0,
+                "buy_high": 240.0,
+                "sell_low": 270.0,
+                "sell_high": 275.0,
+                "rationale": "Buy near 10-day support (11.3% below current price) and sell near 10-day high (4.2% above current price) to capture potential upside while respecting key levels."
+            }
+        },
+        "consensus": {
+            "buy_low": 245.94,
+            "buy_high": 249.79,
+            "sell_low": 267.16,
+            "sell_high": 271.19,
+            "consensus_cv": 0.0414
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 6.95
+    },
+    "PFE": {
+        "close": 28.61,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 28.3,
+                "buy_high": 28.5,
+                "sell_low": 28.7,
+                "sell_high": 29.0,
+                "rationale": "Given the recent losses and technical indicators, a cautious approach is warranted with entry near support and exit near resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 28.2,
+                "buy_high": 28.3,
+                "sell_low": 28.7,
+                "sell_high": 28.8,
+                "rationale": "Buy near 10-day low support ($27.50) and 20-day SMA ($27.86), sell near 10-day high resistance ($28.90) with positive news catalysts supporting upside."
+            }
+        },
+        "consensus": {
+            "buy_low": 28.25,
+            "buy_high": 28.39,
+            "sell_low": 28.7,
+            "sell_high": 28.89,
+            "consensus_cv": 0.0035
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.09
+    },
+    "PBR": {
+        "close": 16.8,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 16.5,
+                "buy_high": 16.7,
+                "sell_low": 16.9,
+                "sell_high": 17.2,
+                "rationale": "Given the current oversold RSI and recent price action, a potential bounce towards resistance is likely."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 15.5,
+                "buy_high": 16.26,
+                "sell_low": 16.5,
+                "sell_high": 17.65,
+                "rationale": "Buy near 10-day low support and 20-day SMA, sell near 10-day high resistance considering oversold RSI."
+            }
+        },
+        "consensus": {
+            "buy_low": 15.97,
+            "buy_high": 16.47,
+            "sell_low": 16.69,
+            "sell_high": 17.44,
+            "consensus_cv": 0.0133
+        },
+        "signal": "STALE",
+        "upside_pct": null
+    },
+    "XLU": {
+        "close": 44.51,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 43.97,
+                "buy_high": 44.2,
+                "sell_low": 44.65,
+                "sell_high": 44.88,
+                "rationale": "Considering the overbought RSI and price near resistance, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 43.5,
+                "buy_high": 44.0,
+                "sell_low": 44.5,
+                "sell_high": 45.0,
+                "rationale": "Overbought conditions (RSI 66.2, Bollinger %B 1.07) suggest a pullback to support near 43.5-44.0, with resistance near the 10-day high at 44.51."
+            }
+        },
+        "consensus": {
+            "buy_low": 43.72,
+            "buy_high": 44.09,
+            "sell_low": 44.57,
+            "sell_high": 44.94,
+            "consensus_cv": 0.0023
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.09
+    },
+    "FXI": {
+        "close": 31.75,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 31.2,
+                "buy_high": 31.45,
+                "sell_low": 32.0,
+                "sell_high": 32.42,
+                "rationale": "Entering a long position near the recent support level and taking profit closer to resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 31.5,
+                "buy_high": 31.75,
+                "sell_low": 32.03,
+                "sell_high": 32.05,
+                "rationale": "Buy near 10-day low support ($32.55) and 20-day SMA ($32.03), sell near 20-day SMA resistance."
+            }
+        },
+        "consensus": {
+            "buy_low": 31.36,
+            "buy_high": 31.61,
+            "sell_low": 32.02,
+            "sell_high": 32.23,
+            "consensus_cv": 0.0047
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.3
+    },
+    "TLT": {
+        "close": 79.79,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 79.66,
+                "buy_high": 79.8,
+                "sell_low": 80.1,
+                "sell_high": 80.34,
+                "rationale": "Current price near support with below average volume suggests a potential bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 79.0,
+                "buy_high": 79.5,
+                "sell_low": 82.0,
+                "sell_high": 82.5,
+                "rationale": "Buy near 10-day low support ($79.00-$79.50), sell near 10-day high resistance ($82.00-$82.50) considering recent positive news and neutral RSI."
+            }
+        },
+        "consensus": {
+            "buy_low": 79.31,
+            "buy_high": 79.64,
+            "sell_low": 81.1,
+            "sell_high": 81.48,
+            "consensus_cv": 0.0117
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 1.83
+    },
+    "CMCSA": {
+        "close": 25.29,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 24.9,
+                "buy_high": 25.1,
+                "sell_low": 25.6,
+                "sell_high": 25.8,
+                "rationale": "Current price is near support and resistance levels, indicating a potential range for entry and exit."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 24.25,
+                "buy_high": 25.4,
+                "sell_low": 26.3,
+                "sell_high": 26.5,
+                "rationale": "Buy near 10-day low support (+4.1%), sell near 10-day high resistance (-3.4%), considering recent positive news but accounting for recent losses."
+            }
+        },
+        "consensus": {
+            "buy_low": 24.56,
+            "buy_high": 25.26,
+            "sell_low": 25.97,
+            "sell_high": 26.17,
+            "consensus_cv": 0.0135
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.81
+    },
+    "SCHX": {
+        "close": 29.1,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 28.66,
+                "buy_high": 28.95,
+                "sell_low": 29.54,
+                "sell_high": 29.83,
+                "rationale": "Fallback range (model output unparseable)",
+                "fallback": true
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 28.16,
+                "buy_high": 28.69,
+                "sell_low": 29.19,
+                "sell_high": 29.69,
+                "rationale": "Entry near 10-day low support, exit near 10-day high resistance with neutral RSI."
+            }
+        },
+        "consensus": null,
+        "signal": "SKIP",
+        "upside_pct": null
+    },
+    "KDP": {
+        "close": 35.12,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 34.09,
+                "buy_high": 34.67,
+                "sell_low": 35.12,
+                "sell_high": 35.8,
+                "rationale": "Current price near support with positive news, suggesting a potential rebound towards resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 34.2,
+                "buy_high": 34.8,
+                "sell_low": 35.2,
+                "sell_high": 35.45,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance."
+            }
+        },
+        "consensus": {
+            "buy_low": 34.15,
+            "buy_high": 34.74,
+            "sell_low": 35.16,
+            "sell_high": 35.62,
+            "consensus_cv": 0.0019
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.21
+    },
+    "SPY": {
+        "close": 738.85,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 728.0,
+                "buy_high": 734.0,
+                "sell_low": 740.0,
+                "sell_high": 745.0,
+                "rationale": "Given the recent price action and technical indicators, a long position could be considered near support with an eye on resistance for taking profits."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 728.86,
+                "buy_high": 730.33,
+                "sell_low": 739.16,
+                "sell_high": 740.22,
+                "rationale": "Buy near 20-day SMA and 10-day low support, sell near Bollinger band upper and recent high resistance levels with neutral RSI and below-average volume."
+            }
+        },
+        "consensus": {
+            "buy_low": 728.45,
+            "buy_high": 732.07,
+            "sell_low": 739.56,
+            "sell_high": 742.48,
+            "consensus_cv": 0.0025
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.02
+    },
+    "EFA": {
+        "close": 101.89,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 100.89,
+                "buy_high": 101.34,
+                "sell_low": 102.09,
+                "sell_high": 102.54,
+                "rationale": "The price is near the upper Bollinger band and RSI indicates a neutral to slightly bullish sentiment."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 95.8,
+                "buy_high": 96.0,
+                "sell_low": 101.89,
+                "sell_high": 102.2,
+                "rationale": "Entry near 10-day low support (95.80) and exit near 10-day high resistance (102.00), supported by recent volume and positive trade agreement news."
+            }
+        },
+        "consensus": {
+            "buy_low": 98.21,
+            "buy_high": 98.53,
+            "sell_low": 101.98,
+            "sell_high": 102.36,
+            "consensus_cv": 0.0271
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 3.5
+    },
+    "AAPL": {
+        "close": 351.07,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 348.51,
+                "buy_high": 350.88,
+                "sell_low": 352.29,
+                "sell_high": 354.33,
+                "rationale": "Given the recent price action and technical indicators, a long position is favorable near support with take profit near resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 349.5,
+                "buy_high": 352.3,
+                "sell_low": 358.57,
+                "sell_high": 358.57,
+                "rationale": "Buy near 10-day low support ($352.30) and sell near 10-day high resistance ($358.57), with price near 20-day SMA and Bollinger %B suggesting potential upside."
+            }
+        },
+        "consensus": {
+            "buy_low": 349.03,
+            "buy_high": 351.63,
+            "sell_low": 355.6,
+            "sell_high": 356.56,
+            "consensus_cv": 0.0088
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.13
+    },
+    "PCG": {
+        "close": 14.65,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 14.3,
+                "buy_high": 14.5,
+                "sell_low": 14.7,
+                "sell_high": 14.9,
+                "rationale": "Considering the overbought RSI and proximity to resistance, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 14.0,
+                "buy_high": 14.5,
+                "sell_low": 14.7,
+                "sell_high": 15.0,
+                "rationale": "Overbought conditions near 14.65, but support near 14.00-14.50 and resistance near 14.70-15.00."
+            }
+        },
+        "consensus": {
+            "buy_low": 14.14,
+            "buy_high": 14.5,
+            "sell_low": 14.7,
+            "sell_high": 14.95,
+            "consensus_cv": 0.0
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.38
+    },
+    "NKE": {
+        "close": 35.46,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 34.98,
+                "buy_high": 35.2,
+                "sell_low": 36.1,
+                "sell_high": 37.05,
+                "rationale": "Considering recent price action and technical indicators, a long position is favorable near support with an eye on resistance for taking profits."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 33.0,
+                "buy_high": 34.5,
+                "sell_low": 36.0,
+                "sell_high": 37.0,
+                "rationale": "Buy near 10-day low support ($33.00) and 20-day SMA ($33.90), sell near 10-day high resistance ($37.00) to capture potential bounce after recent losses."
+            }
+        },
+        "consensus": {
+            "buy_low": 33.94,
+            "buy_high": 34.83,
+            "sell_low": 36.05,
+            "sell_high": 37.02,
+            "consensus_cv": 0.01
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 3.5
+    },
+    "GOOGL": {
+        "close": 291.76,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 285.0,
+                "buy_high": 291.76,
+                "sell_low": 291.77,
+                "sell_high": 300.0,
+                "rationale": "Considering recent price action and technical indicators, a buy near support with a take profit near resistance is prudent."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 265.62,
+                "buy_high": 285.0,
+                "sell_low": 300.0,
+                "sell_high": 305.0,
+                "rationale": "Support near 10-day low and 20-day SMA, resistance near 10-day high with neutral RSI and volume."
+            }
+        },
+        "consensus": {
+            "buy_low": 274.79,
+            "buy_high": 288.2,
+            "sell_low": 296.11,
+            "sell_high": 302.63,
+            "consensus_cv": 0.0139
+        },
+        "signal": "SKIP",
+        "upside_pct": 2.74
+    },
+    "INFY": {
+        "close": 12.86,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 12.64,
+                "buy_high": 12.8,
+                "sell_low": 13.05,
+                "sell_high": 13.2,
+                "rationale": "Given the recent price action and technical indicators, a buy near support and sell near resistance is recommended."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 12.5,
+                "buy_high": 12.7,
+                "sell_low": 13.0,
+                "sell_high": 13.2,
+                "rationale": "Buy near 10-day low support ($11.46) but above recent low ($12.17), sell near 10-day high resistance ($13.17) and 20-day SMA ($13.32)."
+            }
+        },
+        "consensus": {
+            "buy_low": 12.57,
+            "buy_high": 12.75,
+            "sell_low": 13.02,
+            "sell_high": 13.2,
+            "consensus_cv": 0.0039
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.12
+    },
+    "BSX": {
+        "close": 44.1,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 43.5,
+                "buy_high": 43.9,
+                "sell_low": 44.6,
+                "sell_high": 45.2,
+                "rationale": "Considering recent losses and technical indicators, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 42.62,
+                "buy_high": 43.5,
+                "sell_low": 44.5,
+                "sell_high": 45.4,
+                "rationale": "Buy near recent support at $42.62, sell near 10-day high resistance at $44.98."
+            }
+        },
+        "consensus": {
+            "buy_low": 43.04,
+            "buy_high": 43.69,
+            "sell_low": 44.55,
+            "sell_high": 45.31,
+            "consensus_cv": 0.0046
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 1.97
+    },
+    "XLB": {
+        "close": 51.54,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 50.94,
+                "buy_high": 51.23,
+                "sell_low": 51.87,
+                "sell_high": 52.16,
+                "rationale": "Considering recent price action and technical indicators, a long position is favorable near support with an eye on resistance for taking profits."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 48.35,
+                "buy_high": 50.0,
+                "sell_low": 51.18,
+                "sell_high": 51.5,
+                "rationale": "Buy near 10-day low at $48.35, sell near 10-day high at $51.18 with neutral RSI and below-average volume."
+            }
+        },
+        "consensus": {
+            "buy_low": 49.58,
+            "buy_high": 50.58,
+            "sell_low": 51.51,
+            "sell_high": 51.81,
+            "consensus_cv": 0.0121
+        },
+        "signal": "STALE",
+        "upside_pct": null
+    },
+    "XLV": {
+        "close": 183.81,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 180.56,
+                "buy_high": 182.09,
+                "sell_low": 183.81,
+                "sell_high": 184.93,
+                "rationale": "Entering a long position near the recent support level and taking profit closer to resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 177.0,
+                "buy_high": 184.5,
+                "sell_low": 185.1,
+                "sell_high": 185.1,
+                "rationale": "Buy near 10-day low and 20-day SMA, sell near 10-day high; low Bollinger %B and positive sector news suggest upside potential."
+            }
+        },
+        "consensus": {
+            "buy_low": 178.68,
+            "buy_high": 183.36,
+            "sell_low": 184.49,
+            "sell_high": 185.02,
+            "consensus_cv": 0.0066
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.62
+    },
+    "CX": {
+        "close": 10.35,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 10.25,
+                "buy_high": 10.35,
+                "sell_low": 10.4,
+                "sell_high": 10.6,
+                "rationale": "Given the recent upgrades and elevated volume, there is potential for a short-term rally but caution near resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 9.72,
+                "buy_high": 10.0,
+                "sell_low": 10.95,
+                "sell_high": 11.2,
+                "rationale": "Entry near 10-day low support ($9.72) and recent upgrades, exit near 20-day high resistance ($10.95)."
+            }
+        },
+        "consensus": {
+            "buy_low": 9.97,
+            "buy_high": 10.17,
+            "sell_low": 10.69,
+            "sell_high": 10.92,
+            "consensus_cv": 0.0257
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 5.11
+    },
+    "KO": {
+        "close": 94.6,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 93.8,
+                "buy_high": 94.6,
+                "sell_low": 95.2,
+                "sell_high": 97.1,
+                "rationale": "Given the current oversold conditions and recent support levels, a long position could be considered near the 10-day low with an exit strategy targeting the resistance level."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 94.6,
+                "buy_high": 95.0,
+                "sell_low": 96.9,
+                "sell_high": 97.73,
+                "rationale": "Buy near 10-day low support and oversold conditions; sell near 20-day SMA and prior high resistance."
+            }
+        },
+        "consensus": {
+            "buy_low": 94.22,
+            "buy_high": 94.81,
+            "sell_low": 96.1,
+            "sell_high": 97.43,
+            "consensus_cv": 0.0088
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.36
+    },
+    "SCHD": {
+        "close": 35.6,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 35.2,
+                "buy_high": 35.4,
+                "sell_low": 35.8,
+                "sell_high": 36.0,
+                "rationale": "Current price is near the upper Bollinger band and RSI suggests some overbought conditions."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 35.07,
+                "buy_high": 35.43,
+                "sell_low": 36.14,
+                "sell_high": 36.5,
+                "rationale": "Fallback range (model output unparseable)",
+                "fallback": true
+            }
+        },
+        "consensus": null,
+        "signal": "SKIP",
+        "upside_pct": null
+    },
+    "PATH": {
+        "close": 11.9,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "skipped": true,
+                "reason": "upcoming_earnings"
+            },
+            "deepseek-r1:8b": {
+                "skipped": true,
+                "reason": "upcoming_earnings"
+            }
+        },
+        "consensus": null,
+        "signal": "SKIP",
+        "upside_pct": null
+    },
+    "CCL": {
+        "close": 29.21,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 28.5,
+                "buy_high": 29.1,
+                "sell_low": 29.3,
+                "sell_high": 29.7,
+                "rationale": "Given the recent price action and technical indicators, a long position is favorable near support with potential to take profit near resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 28.5,
+                "buy_high": 28.7,
+                "sell_low": 29.5,
+                "sell_high": 29.7,
+                "rationale": "Buy near 10-day support, sell near 10-day resistance levels."
+            }
+        },
+        "consensus": {
+            "buy_low": 28.5,
+            "buy_high": 28.89,
+            "sell_low": 29.41,
+            "sell_high": 29.7,
+            "consensus_cv": 0.0069
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 1.8
+    },
+    "IWM": {
+        "close": 276.94,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 274.0,
+                "buy_high": 275.0,
+                "sell_low": 276.94,
+                "sell_high": 278.0,
+                "rationale": "Considering recent price action and technical indicators, a long position could be initiated near support with an aim to take profit near resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 240.0,
+                "buy_high": 250.0,
+                "sell_low": 287.0,
+                "sell_high": 290.0,
+                "rationale": "IWM nears 10-day high after consolidation, buy below 10-day low near $263, sell above $287."
+            }
+        },
+        "consensus": {
+            "buy_low": 256.08,
+            "buy_high": 261.83,
+            "sell_low": 282.24,
+            "sell_high": 284.32,
+            "consensus_cv": 0.0477
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 7.8
+    },
+    "VZ": {
+        "close": 47.81,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 46.81,
+                "buy_high": 47.2,
+                "sell_low": 47.5,
+                "sell_high": 47.81,
+                "rationale": "Considering the overbought RSI and price near resistance, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 45.35,
+                "buy_high": 46.56,
+                "sell_low": 48.1,
+                "sell_high": 48.5,
+                "rationale": "Overbought conditions near 10-day high, but support at 10-day low."
+            }
+        },
+        "consensus": {
+            "buy_low": 46.04,
+            "buy_high": 46.86,
+            "sell_low": 47.82,
+            "sell_high": 48.17,
+            "consensus_cv": 0.0068
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.05
+    },
+    "HBAN": {
+        "close": 14.65,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 14.5,
+                "buy_high": 14.65,
+                "sell_low": 14.8,
+                "sell_high": 15.2,
+                "rationale": "Current price near support with RSI indicating neutral to oversold conditions."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 14.3,
+                "buy_high": 15.0,
+                "sell_low": 15.05,
+                "sell_high": 15.5,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance with price in oversold territory."
+            }
+        },
+        "consensus": {
+            "buy_low": 14.39,
+            "buy_high": 14.83,
+            "sell_low": 14.93,
+            "sell_high": 15.36,
+            "consensus_cv": 0.0118
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.67
+    },
+    "HPQ": {
+        "close": 31.77,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 30.56,
+                "buy_high": 31.77,
+                "sell_low": 32.48,
+                "sell_high": 33.0,
+                "rationale": "Considering the recent price action and technical indicators, a buy near support with take profit near resistance is recommended."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 29.0,
+                "buy_high": 29.5,
+                "sell_low": 32.0,
+                "sell_high": 32.5,
+                "rationale": "Support near 10-day low, resistance near 10-day high and price target."
+            }
+        },
+        "consensus": {
+            "buy_low": 29.74,
+            "buy_high": 30.57,
+            "sell_low": 32.23,
+            "sell_high": 32.74,
+            "consensus_cv": 0.0371
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 5.43
+    },
+    "NCLH": {
+        "close": 19.13,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 17.5,
+                "buy_high": 18.91,
+                "sell_low": 18.92,
+                "sell_high": 19.6,
+                "rationale": "Considering the overbought RSI and price near resistance, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 17.0,
+                "buy_high": 17.5,
+                "sell_low": 19.5,
+                "sell_high": 19.78,
+                "rationale": "Buy near 10-day support (15.99) but above current price; sell near 10-day resistance (19.78) to capture upside while respecting overbought conditions."
+            }
+        },
+        "consensus": {
+            "buy_low": 17.24,
+            "buy_high": 18.17,
+            "sell_low": 19.23,
+            "sell_high": 19.69,
+            "consensus_cv": 0.0387
+        },
+        "signal": "SKIP",
+        "upside_pct": 5.83
+    },
+    "DVN": {
+        "close": 44.77,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 42.0,
+                "buy_high": 43.5,
+                "sell_low": 45.0,
+                "sell_high": 46.0,
+                "rationale": "Current price is near resistance and technical indicators suggest a potential pullback."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 41.3,
+                "buy_high": 42.0,
+                "sell_low": 43.0,
+                "sell_high": 43.5,
+                "rationale": "Buy near 20-day SMA and 10-day low support, sell near 5-7% gains above current price."
+            }
+        },
+        "consensus": {
+            "buy_low": 41.63,
+            "buy_high": 42.71,
+            "sell_low": 43.95,
+            "sell_high": 44.68,
+            "consensus_cv": 0.0227
+        },
+        "signal": "STALE",
+        "upside_pct": null
+    },
+    "MSFT": {
+        "close": 476.65,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 471.98,
+                "buy_high": 475.29,
+                "sell_low": 480.0,
+                "sell_high": 486.0,
+                "rationale": "Price is near support and oversold, with a potential bounce towards resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 475.0,
+                "buy_high": 485.0,
+                "sell_low": 500.0,
+                "sell_high": 508.0,
+                "rationale": "Buy near 10-day low support and 20-day SMA; sell near 10-day high resistance and Bollinger band."
+            }
+        },
+        "consensus": {
+            "buy_low": 473.57,
+            "buy_high": 476.65,
+            "sell_low": 490.54,
+            "sell_high": 497.59,
+            "consensus_cv": 0.0204,
+            "buy_high_model": 480.41
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.11
+    },
+    "PBR.A": {
+        "close": 14.93,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 14.65,
+                "buy_high": 14.93,
+                "sell_low": 14.98,
+                "sell_high": 15.2,
+                "rationale": "Considering the recent losses and technical indicators, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 13.5,
+                "buy_high": 15.2,
+                "sell_low": 15.3,
+                "sell_high": 15.72,
+                "rationale": "Oversold RSI and price near 10-day low support a potential rebound, targeting resistance near the 10-day high."
+            }
+        },
+        "consensus": {
+            "buy_low": 14.04,
+            "buy_high": 15.07,
+            "sell_low": 15.15,
+            "sell_high": 15.47,
+            "consensus_cv": 0.0105
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.53
+    },
+    "CMG": {
+        "close": 38.02,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 37.12,
+                "buy_high": 37.6,
+                "sell_low": 38.02,
+                "sell_high": 38.5,
+                "rationale": "Current price is near resistance and overbought, suggesting a cautious approach."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 35.1,
+                "buy_high": 35.5,
+                "sell_low": 38.5,
+                "sell_high": 39.0,
+                "rationale": "Entry near 10-day low support (35.10-35.50), target near 10-day high resistance (38.50-39.00) considering overbought conditions and positive momentum."
+            }
+        },
+        "consensus": {
+            "buy_low": 36.06,
+            "buy_high": 36.49,
+            "sell_low": 38.27,
+            "sell_high": 38.76,
+            "consensus_cv": 0.0287
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 4.88
+    },
+    "KHC": {
+        "close": 25.55,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 24.64,
+                "buy_high": 25.09,
+                "sell_low": 25.55,
+                "sell_high": 26.31,
+                "rationale": "Current price near support and resistance levels suggests a balanced entry and exit strategy."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 24.35,
+                "buy_high": 24.7,
+                "sell_low": 26.6,
+                "sell_high": 26.7,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance based on recent technical levels and consistent winning performance."
+            }
+        },
+        "consensus": {
+            "buy_low": 24.49,
+            "buy_high": 24.88,
+            "sell_low": 26.1,
+            "sell_high": 26.52,
+            "consensus_cv": 0.0201
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 4.9
+    },
+    "WMT": {
+        "close": 126.62,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 125.09,
+                "buy_high": 126.62,
+                "sell_low": 127.39,
+                "sell_high": 128.74,
+                "rationale": "Given the recent price action and technical indicators, a long position is favorable near support with an exit strategy targeting resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 123.3,
+                "buy_high": 125.0,
+                "sell_low": 127.0,
+                "sell_high": 128.0,
+                "rationale": "Buy near the 10-day low (support) and sell near the 20-day SMA (resistance), considering the oversold conditions and recent news."
+            }
+        },
+        "consensus": {
+            "buy_low": 124.15,
+            "buy_high": 125.77,
+            "sell_low": 127.18,
+            "sell_high": 128.35,
+            "consensus_cv": 0.0064
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.12
+    },
+    "USHY": {
+        "close": 35.23,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 35.1,
+                "buy_high": 35.23,
+                "sell_low": 35.24,
+                "sell_high": 35.38,
+                "rationale": "Given the recent price action and technical indicators, a long position could be considered near support with an eye on resistance for taking profits."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 35.1,
+                "buy_high": 35.2,
+                "sell_low": 35.28,
+                "sell_high": 35.3,
+                "rationale": "Support near 10-day low, resistance near 10-day high and 20-day SMA."
+            }
+        },
+        "consensus": {
+            "buy_low": 35.1,
+            "buy_high": 35.21,
+            "sell_low": 35.26,
+            "sell_high": 35.34,
+            "consensus_cv": 0.0006
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.14
+    },
+    "KMI": {
+        "close": 33.52,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 32.97,
+                "buy_high": 33.1,
+                "sell_low": 33.4,
+                "sell_high": 33.65,
+                "rationale": "Considering the overbought condition and recent price action, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 31.45,
+                "buy_high": 32.0,
+                "sell_low": 33.52,
+                "sell_high": 33.8,
+                "rationale": "Price near 10-day high but above 20-day SMA, elevated volume indicates strong interest, Bollinger %B near overbought suggests potential pullback."
+            }
+        },
+        "consensus": {
+            "buy_low": 32.17,
+            "buy_high": 32.52,
+            "sell_low": 33.46,
+            "sell_high": 33.73,
+            "consensus_cv": 0.0169
+        },
+        "signal": "STALE",
+        "upside_pct": null
+    },
+    "CVS": {
+        "close": 84.22,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 81.03,
+                "buy_high": 82.69,
+                "sell_low": 84.22,
+                "sell_high": 85.73,
+                "rationale": "Given the recent price action and technical indicators, a long position is favorable near support with an exit strategy targeting resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 77.72,
+                "buy_high": 84.22,
+                "sell_low": 84.5,
+                "sell_high": 84.68,
+                "rationale": "Buy range targets support near the 10-day low, while sell levels aim for resistance near the 20-day moving average."
+            }
+        },
+        "consensus": {
+            "buy_low": 79.29,
+            "buy_high": 83.5,
+            "sell_low": 84.37,
+            "sell_high": 85.18,
+            "consensus_cv": 0.0091
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.04
+    },
+    "JHX": {
+        "close": 28.23,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 27.5,
+                "buy_high": 28.0,
+                "sell_low": 28.4,
+                "sell_high": 29.1,
+                "rationale": "Considering recent price action and technical indicators, a buy range near support and sell range near resistance is optimal."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 28.0,
+                "buy_high": 28.23,
+                "sell_low": 29.0,
+                "sell_high": 29.2,
+                "rationale": "Price near 10-day low but close to 20-day SMA, suggesting potential support near current levels and resistance near 10-day high."
+            }
+        },
+        "consensus": {
+            "buy_low": 27.76,
+            "buy_high": 28.12,
+            "sell_low": 28.72,
+            "sell_high": 29.15,
+            "consensus_cv": 0.0104
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.13
+    },
+    "JBS": {
+        "close": 12.85,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 12.3,
+                "buy_high": 12.5,
+                "sell_low": 12.7,
+                "sell_high": 12.96,
+                "rationale": "Considering the overbought condition and recent price action, a pullback to support levels presents an opportunity to enter long positions."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 12.5,
+                "buy_high": 12.6,
+                "sell_low": 13.0,
+                "sell_high": 13.1,
+                "rationale": "Buy near 10-day low support ($11.70) at $12.50-12.60, sell near 10-day high resistance ($13.26) at $13.00-13.10 due to moderately overbought RSI and elevated volume."
+            }
+        },
+        "consensus": {
+            "buy_low": 12.41,
+            "buy_high": 12.55,
+            "sell_low": 12.86,
+            "sell_high": 13.03,
+            "consensus_cv": 0.0116
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.47
+    },
+    "VCIT": {
+        "close": 78.67,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 78.6,
+                "buy_high": 78.65,
+                "sell_low": 79.1,
+                "sell_high": 79.2,
+                "rationale": "Given the current oversold conditions and recent support at $78.64, a long position is warranted with profit-taking near resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 78.5,
+                "buy_high": 78.7,
+                "sell_low": 79.0,
+                "sell_high": 79.1,
+                "rationale": "Entry near 10-day low support ($78.67) with neutral RSI (40.6), target resistance near 10-day high."
+            }
+        },
+        "consensus": {
+            "buy_low": 78.55,
+            "buy_high": 78.68,
+            "sell_low": 79.05,
+            "sell_high": 79.15,
+            "consensus_cv": 0.0006
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.47
+    },
+    "LFST": {
+        "close": 12.87,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 12.5,
+                "buy_high": 12.87,
+                "sell_low": 13.4,
+                "sell_high": 13.6,
+                "rationale": "Price is near support and Bollinger lower band, indicating potential for a bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 11.7,
+                "buy_high": 12.87,
+                "sell_low": 13.93,
+                "sell_high": 14.78,
+                "rationale": "Price near 10-day low support and oversold with elevated volume suggests potential bounce, while 20-day SMA and 10-day high act as resistance."
+            }
+        },
+        "consensus": {
+            "buy_low": 12.08,
+            "buy_high": 12.87,
+            "sell_low": 13.68,
+            "sell_high": 14.22,
+            "consensus_cv": 0.0193
+        },
+        "signal": "SKIP",
+        "upside_pct": 6.29
+    },
+    "INDA": {
+        "close": 52.79,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 52.3,
+                "buy_high": 52.69,
+                "sell_low": 52.89,
+                "sell_high": 53.18,
+                "rationale": "Considering the overbought RSI and below-average volume, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 51.55,
+                "buy_high": 52.0,
+                "sell_low": 53.5,
+                "sell_high": 53.7,
+                "rationale": "Overbought conditions (RSI 71.4) suggest a pullback to support near $51.55, with resistance near $53.50 and $53.70."
+            }
+        },
+        "consensus": {
+            "buy_low": 51.9,
+            "buy_high": 52.33,
+            "sell_low": 53.21,
+            "sell_high": 53.45,
+            "consensus_cv": 0.0066
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 1.68
+    },
+    "ONON": {
+        "close": 30.74,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 30.5,
+                "buy_high": 30.74,
+                "sell_low": 31.25,
+                "sell_high": 31.82,
+                "rationale": "Considering recent price action and technical indicators, a long position is warranted near support with an eye on resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 30.74,
+                "buy_high": 30.91,
+                "sell_low": 31.25,
+                "sell_high": 32.45,
+                "rationale": "Buy near 10-day low support ($30.91) and sell near 10-day high resistance ($32.45)."
+            }
+        },
+        "consensus": {
+            "buy_low": 30.63,
+            "buy_high": 30.83,
+            "sell_low": 31.25,
+            "sell_high": 32.15,
+            "consensus_cv": 0.0028
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.36
+    },
+    "SCHB": {
+        "close": 28.49,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 28.1,
+                "buy_high": 28.36,
+                "sell_low": 28.57,
+                "sell_high": 28.74,
+                "rationale": "Considering recent price action and technical indicators, a long position is favorable near support with an exit strategy near resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 28.1,
+                "buy_high": 28.2,
+                "sell_low": 28.5,
+                "sell_high": 28.97,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance, with SMA as additional support."
+            }
+        },
+        "consensus": {
+            "buy_low": 28.1,
+            "buy_high": 28.28,
+            "sell_low": 28.53,
+            "sell_high": 28.86,
+            "consensus_cv": 0.0028
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.88
+    },
+    "VG": {
+        "close": 13.04,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 12.74,
+                "buy_high": 13.04,
+                "sell_low": 13.05,
+                "sell_high": 13.34,
+                "rationale": "Considering the overbought condition and recent price action, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 12.84,
+                "buy_high": 12.97,
+                "sell_low": 13.24,
+                "sell_high": 13.37,
+                "rationale": "Fallback range (model output unparseable)",
+                "fallback": true
+            }
+        },
+        "consensus": null,
+        "signal": "SKIP",
+        "upside_pct": null
+    },
+    "JD": {
+        "close": 25.57,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 25.0,
+                "buy_high": 25.3,
+                "sell_low": 26.0,
+                "sell_high": 26.5,
+                "rationale": "Considering recent losses and technical indicators, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 24.9,
+                "buy_high": 25.3,
+                "sell_low": 26.0,
+                "sell_high": 27.28,
+                "rationale": "Buy near 10-day low support, sell near 20-day SMA resistance."
+            }
+        },
+        "consensus": {
+            "buy_low": 24.95,
+            "buy_high": 25.3,
+            "sell_low": 26.0,
+            "sell_high": 26.91,
+            "consensus_cv": 0.0
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.77
+    },
+    "GOOG": {
+        "close": 288.56,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 285.06,
+                "buy_high": 287.13,
+                "sell_low": 290.06,
+                "sell_high": 294.06,
+                "rationale": "Considering recent losses and technical indicators, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 270.0,
+                "buy_high": 285.0,
+                "sell_low": 295.0,
+                "sell_high": 300.0,
+                "rationale": "Price near 10-day low support, consider long entries below $288.56 with targets near 10-day high resistance."
+            }
+        },
+        "consensus": {
+            "buy_low": 277.12,
+            "buy_high": 286.01,
+            "sell_low": 292.66,
+            "sell_high": 297.19,
+            "consensus_cv": 0.0084
+        },
+        "signal": "SKIP",
+        "upside_pct": 2.33
+    },
+    "UBER": {
+        "close": 66.15,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 64.5,
+                "buy_high": 65.79,
+                "sell_low": 67.15,
+                "sell_high": 68.35,
+                "rationale": "Considering recent price action and technical indicators, a long position is favorable near support with an eye on resistance for taking profits."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 63.5,
+                "buy_high": 67.0,
+                "sell_low": 67.5,
+                "sell_high": 69.0,
+                "rationale": "Buy near 10-day low support ($63.50) and 20-day SMA ($67.50), sell near 10-day high resistance ($69.00) with positive news catalysts."
+            }
+        },
+        "consensus": {
+            "buy_low": 63.97,
+            "buy_high": 66.43,
+            "sell_low": 67.33,
+            "sell_high": 68.69,
+            "consensus_cv": 0.0091
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.35
+    },
+    "NEE": {
+        "close": 87.48,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 86.25,
+                "buy_high": 87.0,
+                "sell_low": 87.5,
+                "sell_high": 88.13,
+                "rationale": "Considering the overbought RSI and price near resistance, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 85.59,
+                "buy_high": 86.0,
+                "sell_low": 87.0,
+                "sell_high": 88.0,
+                "rationale": "Overbought conditions suggest a pullback to the 20-day SMA support level."
+            }
+        },
+        "consensus": {
+            "buy_low": 85.9,
+            "buy_high": 86.47,
+            "sell_low": 87.24,
+            "sell_high": 88.06,
+            "consensus_cv": 0.0058
+        },
+        "signal": "STALE",
+        "upside_pct": null
+    },
+    "SPTL": {
+        "close": 24.42,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 24.38,
+                "buy_high": 24.45,
+                "sell_low": 24.6,
+                "sell_high": 24.75,
+                "rationale": "Given the current price near support and below average volume, a long position could be considered with tight stop loss."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 24.35,
+                "buy_high": 24.5,
+                "sell_low": 24.7,
+                "sell_high": 25.14,
+                "rationale": "Price near 10-day low support and oversold conditions (Bollinger %B=0.23) with resistance near 10-day high."
+            }
+        },
+        "consensus": {
+            "buy_low": 24.36,
+            "buy_high": 24.48,
+            "sell_low": 24.65,
+            "sell_high": 24.96,
+            "consensus_cv": 0.002
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.69
+    },
+    "XLK": {
+        "close": 164.01,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 158.49,
+                "buy_high": 160.72,
+                "sell_low": 163.9,
+                "sell_high": 166.07,
+                "rationale": "Current price is near support and resistance levels, indicating potential for a bounce or continuation of the trend."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 149.0,
+                "buy_high": 163.76,
+                "sell_low": 165.0,
+                "sell_high": 169.28,
+                "rationale": "Support near 10-day low, resistance near 10-day high and 20-day SMA."
+            }
+        },
+        "consensus": {
+            "buy_low": 153.49,
+            "buy_high": 162.32,
+            "sell_low": 164.48,
+            "sell_high": 167.76,
+            "consensus_cv": 0.0094
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.33
+    },
+    "ET": {
+        "close": 19.74,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 19.36,
+                "buy_high": 19.52,
+                "sell_low": 19.74,
+                "sell_high": 19.9,
+                "rationale": "Price is near resistance and overbought, presenting a potential sell opportunity above current price."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 18.77,
+                "buy_high": 19.47,
+                "sell_low": 19.77,
+                "sell_high": 19.9,
+                "rationale": "Buy near 10-day low support and 20-day SMA, sell near 10-day high resistance despite overbought conditions."
+            }
+        },
+        "consensus": {
+            "buy_low": 19.05,
+            "buy_high": 19.49,
+            "sell_low": 19.76,
+            "sell_high": 19.9,
+            "consensus_cv": 0.0013
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.39
+    },
+    "TME": {
+        "close": 10.34,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 10.25,
+                "buy_high": 10.34,
+                "sell_low": 10.35,
+                "sell_high": 10.46,
+                "rationale": "Price is near resistance and overbought, presenting a cautious approach."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 9.1,
+                "buy_high": 9.15,
+                "sell_low": 10.4,
+                "sell_high": 10.45,
+                "rationale": "Buy near 10-day low support ($9.09), sell near 10-day high resistance ($10.52) considering overbought conditions."
+            }
+        },
+        "consensus": {
+            "buy_low": 9.64,
+            "buy_high": 9.71,
+            "sell_low": 10.38,
+            "sell_high": 10.45,
+            "consensus_cv": 0.0612
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 6.9
+    },
+    "CSCO": {
+        "close": 101.47,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 98.76,
+                "buy_high": 100.67,
+                "sell_low": 102.54,
+                "sell_high": 103.92,
+                "rationale": "Considering recent price action and technical indicators, a buy range near support with a sell target near resistance is prudent."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 100.0,
+                "buy_high": 102.0,
+                "sell_low": 103.0,
+                "sell_high": 104.0,
+                "rationale": "Buy near 20-day SMA and 10-day low +12.7%, sell near Bollinger %B overbought levels."
+            }
+        },
+        "consensus": {
+            "buy_low": 99.41,
+            "buy_high": 101.37,
+            "sell_low": 102.78,
+            "sell_high": 103.96,
+            "consensus_cv": 0.0066
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.39
+    },
+    "KEY": {
+        "close": 19.96,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 19.7,
+                "buy_high": 19.85,
+                "sell_low": 20.3,
+                "sell_high": 20.45,
+                "rationale": "Current price near support with below average volume suggests a potential bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 19.32,
+                "buy_high": 19.47,
+                "sell_low": 20.76,
+                "sell_high": 20.8,
+                "rationale": "Support near 20-day SMA and recent strong performance, with resistance near 10-day high."
+            }
+        },
+        "consensus": {
+            "buy_low": 19.5,
+            "buy_high": 19.65,
+            "sell_low": 20.54,
+            "sell_high": 20.63,
+            "consensus_cv": 0.0112
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 4.53
+    },
+    "SLB": {
+        "close": 49.94,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 48.5,
+                "buy_high": 49.2,
+                "sell_low": 49.7,
+                "sell_high": 50.3,
+                "rationale": "Considering recent price action and technical indicators, a long position is favorable near support with potential to take profit near resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 49.19,
+                "buy_high": 49.69,
+                "sell_low": 50.69,
+                "sell_high": 51.19,
+                "rationale": "Fallback range (model output unparseable)",
+                "fallback": true
+            }
+        },
+        "consensus": null,
+        "signal": "SKIP",
+        "upside_pct": null
+    },
+    "HDB": {
+        "close": 28.48,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 28.04,
+                "buy_high": 28.33,
+                "sell_low": 28.76,
+                "sell_high": 29.15,
+                "rationale": "Price is near resistance and overbought, but strong volume suggests potential continuation."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 28.18,
+                "buy_high": 28.48,
+                "sell_low": 29.05,
+                "sell_high": 29.38,
+                "rationale": "Overbought conditions (RSI 81.9, Bollinger %B 0.85) suggest a pullback to near-term support (10-day low) for long entries, with resistance near the 10-day high for profit targets."
+            }
+        },
+        "consensus": {
+            "buy_low": 28.11,
+            "buy_high": 28.41,
+            "sell_low": 28.91,
+            "sell_high": 29.27,
+            "consensus_cv": 0.005
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 1.76
+    },
+    "SLV": {
+        "close": 40.26,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 39.8,
+                "buy_high": 40.26,
+                "sell_low": 41.5,
+                "sell_high": 42.0,
+                "rationale": "Considering recent losses and technical indicators, a cautious approach is warranted with support near $39.80 and resistance around $41.50."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 35.24,
+                "buy_high": 36.5,
+                "sell_low": 40.5,
+                "sell_high": 41.24,
+                "rationale": "Buy near 10-day low support ($35.24) and sell near 10-day high resistance ($41.24), with Bollinger %B suggesting potential bounce from oversold levels."
+            }
+        },
+        "consensus": {
+            "buy_low": 37.4,
+            "buy_high": 38.28,
+            "sell_low": 40.97,
+            "sell_high": 41.6,
+            "consensus_cv": 0.049
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 7.03
+    },
+    "VTEB": {
+        "close": 48.4,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 48.2,
+                "buy_high": 48.35,
+                "sell_low": 48.6,
+                "sell_high": 48.75,
+                "rationale": "Current price near support with oversold conditions suggests a potential bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 48.26,
+                "buy_high": 48.35,
+                "sell_low": 48.9,
+                "sell_high": 49.0,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance."
+            }
+        },
+        "consensus": {
+            "buy_low": 48.23,
+            "buy_high": 48.35,
+            "sell_low": 48.76,
+            "sell_high": 48.88,
+            "consensus_cv": 0.0031
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.85
+    },
+    "XLRE": {
+        "close": 43.8,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 43.2,
+                "buy_high": 43.5,
+                "sell_low": 43.9,
+                "sell_high": 44.1,
+                "rationale": "Given the recent price action and technical indicators, a long position could be considered near support with an eye on resistance for taking profits."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 42.41,
+                "buy_high": 43.5,
+                "sell_low": 44.24,
+                "sell_high": 44.5,
+                "rationale": "Price near 10-day low (support) and below 10-day high (resistance), with positive sector trends."
+            }
+        },
+        "consensus": {
+            "buy_low": 42.78,
+            "buy_high": 43.5,
+            "sell_low": 44.08,
+            "sell_high": 44.31,
+            "consensus_cv": 0.0039
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.33
+    },
+    "QQQ": {
+        "close": 666.21,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 657.09,
+                "buy_high": 661.46,
+                "sell_low": 668.03,
+                "sell_high": 672.4,
+                "rationale": "Considering recent price action and technical indicators, the entry and exit points are set to capture potential short-term momentum."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 655.0,
+                "buy_high": 660.0,
+                "sell_low": 670.0,
+                "sell_high": 675.0,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance with neutral RSI."
+            }
+        },
+        "consensus": {
+            "buy_low": 655.99,
+            "buy_high": 660.69,
+            "sell_low": 669.07,
+            "sell_high": 673.77,
+            "consensus_cv": 0.0015
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.27
+    },
+    "CPRT": {
+        "close": 29.67,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 29.47,
+                "buy_high": 29.67,
+                "sell_low": 30.17,
+                "sell_high": 30.87,
+                "rationale": "Price near support and oversold conditions suggest a potential bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 29.22,
+                "buy_high": 29.52,
+                "sell_low": 30.12,
+                "sell_high": 30.41,
+                "rationale": "Fallback range (model output unparseable)",
+                "fallback": true
+            }
+        },
+        "consensus": null,
+        "signal": "SKIP",
+        "upside_pct": null
+    },
+    "CSX": {
+        "close": 52.59,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 51.06,
+                "buy_high": 51.84,
+                "sell_low": 52.39,
+                "sell_high": 53.17,
+                "rationale": "Considering the overbought condition and recent price action, a pullback to support is likely before further upside."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 50.0,
+                "buy_high": 50.5,
+                "sell_low": 52.75,
+                "sell_high": 53.0,
+                "rationale": "Buy near 10-day low support ($50.00), sell near 10-day high resistance ($53.00) with overbought Bollinger %B."
+            }
+        },
+        "consensus": {
+            "buy_low": 50.5,
+            "buy_high": 51.13,
+            "sell_low": 52.58,
+            "sell_high": 53.08,
+            "consensus_cv": 0.0131
+        },
+        "signal": "STALE",
+        "upside_pct": null
+    },
+    "VFC": {
+        "close": 20.34,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 20.12,
+                "buy_high": 20.34,
+                "sell_low": 20.5,
+                "sell_high": 20.72,
+                "rationale": "Price is near support and below the 20-day SMA, offering a potential long entry."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 20.0,
+                "buy_high": 20.2,
+                "sell_low": 21.0,
+                "sell_high": 21.2,
+                "rationale": "Buy near support at $20.00-20.20, sell near resistance at $21.00-21.20, balancing recent volatility and technical levels."
+            }
+        },
+        "consensus": {
+            "buy_low": 20.06,
+            "buy_high": 20.27,
+            "sell_low": 20.76,
+            "sell_high": 20.97,
+            "consensus_cv": 0.012
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.42
+    },
+    "NLY": {
+        "close": 17.54,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 17.2,
+                "buy_high": 17.45,
+                "sell_low": 17.65,
+                "sell_high": 17.8,
+                "rationale": "Current price near support with positive momentum, suggesting a potential bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 17.2,
+                "buy_high": 17.4,
+                "sell_low": 17.8,
+                "sell_high": 18.0,
+                "rationale": "Buy near 10-day low support ($17.05), sell near 10-day high resistance ($18.09) in a sideways trend."
+            }
+        },
+        "consensus": {
+            "buy_low": 17.2,
+            "buy_high": 17.42,
+            "sell_low": 17.73,
+            "sell_high": 17.91,
+            "consensus_cv": 0.0042
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 1.78
+    },
+    "EMB": {
+        "close": 89.87,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 89.7,
+                "buy_high": 89.87,
+                "sell_low": 89.95,
+                "sell_high": 90.12,
+                "rationale": "Current price near support and oversold conditions suggest a potential bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 89.87,
+                "buy_high": 89.9,
+                "sell_low": 90.0,
+                "sell_high": 90.75,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance, with neutral RSI and oversold Bollinger %B suggesting potential bounce."
+            }
+        },
+        "consensus": {
+            "buy_low": 89.79,
+            "buy_high": 89.89,
+            "sell_low": 89.98,
+            "sell_high": 90.45,
+            "consensus_cv": 0.0003
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.1
+    },
+    "VEA": {
+        "close": 68.17,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 67.85,
+                "buy_high": 67.95,
+                "sell_low": 68.2,
+                "sell_high": 68.3,
+                "rationale": "Current price near resistance, with positive momentum and volume above average."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 63.47,
+                "buy_high": 68.2,
+                "sell_low": 68.25,
+                "sell_high": 68.3,
+                "rationale": "Price near 10-day high with positive momentum, support at 10-day low."
+            }
+        },
+        "consensus": {
+            "buy_low": 65.54,
+            "buy_high": 68.08,
+            "sell_low": 68.23,
+            "sell_high": 68.3,
+            "consensus_cv": 0.0018
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.22
+    },
+    "TSCO": {
+        "close": 37.73,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 37.27,
+                "buy_high": 37.56,
+                "sell_low": 38.47,
+                "sell_high": 39.02,
+                "rationale": "Entering a long position near the recent support level and taking profit near resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 37.5,
+                "buy_high": 37.73,
+                "sell_low": 38.62,
+                "sell_high": 39.0,
+                "rationale": "Buy near 10-day low support, sell near 20-day SMA resistance."
+            }
+        },
+        "consensus": {
+            "buy_low": 37.39,
+            "buy_high": 37.65,
+            "sell_low": 38.55,
+            "sell_high": 39.01,
+            "consensus_cv": 0.0023
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.39
+    },
+    "NOW": {
+        "close": 89.98,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 87.0,
+                "buy_high": 89.5,
+                "sell_low": 91.0,
+                "sell_high": 93.0,
+                "rationale": "Given the oversold RSI and recent price action, a potential bounce towards resistance is likely."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 87.0,
+                "buy_high": 89.98,
+                "sell_low": 94.5,
+                "sell_high": 95.0,
+                "rationale": "Oversold conditions and proximity to support levels suggest a potential upward reversal."
+            }
+        },
+        "consensus": {
+            "buy_low": 87.0,
+            "buy_high": 89.75,
+            "sell_low": 92.84,
+            "sell_high": 94.05,
+            "consensus_cv": 0.0188
+        },
+        "signal": "SKIP",
+        "upside_pct": 3.44
+    },
+    "NVO": {
+        "close": 41.19,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 40.65,
+                "buy_high": 41.19,
+                "sell_low": 41.27,
+                "sell_high": 41.8,
+                "rationale": "Given the recent price action and technical indicators, a long position could be considered near support with an eye on resistance for taking profits."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 40.76,
+                "buy_high": 41.0,
+                "sell_low": 41.25,
+                "sell_high": 41.5,
+                "rationale": "Price near 20-day SMA and 10-day low, positive news support potential upside, but resistance near 10-day high."
+            }
+        },
+        "consensus": {
+            "buy_low": 40.71,
+            "buy_high": 41.09,
+            "sell_low": 41.26,
+            "sell_high": 41.64,
+            "consensus_cv": 0.0023
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.41
+    },
+    "XBI": {
+        "close": 164.22,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 160.56,
+                "buy_high": 162.02,
+                "sell_low": 163.78,
+                "sell_high": 165.02,
+                "rationale": "Considering the overbought condition and recent price action, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 158.0,
+                "buy_high": 160.0,
+                "sell_low": 162.0,
+                "sell_high": 164.0,
+                "rationale": "Entry near 10-day low support ($154.90) but below 10-day high resistance ($165.02) to avoid overbought conditions; profit targets near current price to capture quick rebounds."
+            }
+        },
+        "consensus": {
+            "buy_low": 159.21,
+            "buy_high": 160.96,
+            "sell_low": 162.84,
+            "sell_high": 164.48,
+            "consensus_cv": 0.0063
+        },
+        "signal": "STALE",
+        "upside_pct": null
+    },
+    "SAN": {
+        "close": 11.87,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 11.7,
+                "buy_high": 11.8,
+                "sell_low": 11.95,
+                "sell_high": 12.03,
+                "rationale": "Current price near support with positive momentum."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 10.93,
+                "buy_high": 11.0,
+                "sell_low": 11.9,
+                "sell_high": 12.0,
+                "rationale": "Buy near support at $10.93-11.00, sell near resistance at $11.90-12.00 based on technical levels and recent volatility."
+            }
+        },
+        "consensus": {
+            "buy_low": 11.29,
+            "buy_high": 11.38,
+            "sell_low": 11.92,
+            "sell_high": 12.01,
+            "consensus_cv": 0.0351
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 4.75
+    },
+    "BP": {
+        "close": 44.97,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 43.5,
+                "buy_high": 44.0,
+                "sell_low": 45.2,
+                "sell_high": 46.0,
+                "rationale": "Considering recent price action and technical indicators, a long position is favorable near support with potential to take profit near resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 43.0,
+                "buy_high": 44.0,
+                "sell_low": 45.0,
+                "sell_high": 45.5,
+                "rationale": "Buy near 10-day support and 20-day SMA, sell near 10-day resistance and positive news catalyst."
+            }
+        },
+        "consensus": {
+            "buy_low": 43.24,
+            "buy_high": 44.0,
+            "sell_low": 45.09,
+            "sell_high": 45.74,
+            "consensus_cv": 0.0022
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.48
+    },
+    "PR": {
+        "close": 22.54,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 21.36,
+                "buy_high": 21.81,
+                "sell_low": 22.54,
+                "sell_high": 23.07,
+                "rationale": "Current price is near resistance and support levels, indicating potential for a range-bound session."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 21.6,
+                "buy_high": 21.8,
+                "sell_low": 22.8,
+                "sell_high": 23.0,
+                "rationale": "Balancing technical support levels (10-day low +9.1%) and recent volatility, while considering sector news, but cautioning against overconfidence from past performance."
+            }
+        },
+        "consensus": {
+            "buy_low": 21.49,
+            "buy_high": 21.8,
+            "sell_low": 22.68,
+            "sell_high": 23.03,
+            "consensus_cv": 0.0057
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 4.04
+    },
+    "IBN": {
+        "close": 37.33,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 36.05,
+                "buy_high": 36.49,
+                "sell_low": 37.18,
+                "sell_high": 37.62,
+                "rationale": "Considering the overbought RSI and proximity to resistance, a cautious approach is warranted."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 34.59,
+                "buy_high": 37.32,
+                "sell_low": 37.34,
+                "sell_high": 37.35,
+                "rationale": "Overbought conditions and proximity to 10-day high suggest resistance, while 10-day low provides support."
+            }
+        },
+        "consensus": {
+            "buy_low": 35.28,
+            "buy_high": 36.93,
+            "sell_low": 37.26,
+            "sell_high": 37.48,
+            "consensus_cv": 0.0112
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.89
+    },
+    "XLI": {
+        "close": 170.88,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 169.0,
+                "buy_high": 170.88,
+                "sell_low": 172.0,
+                "sell_high": 174.0,
+                "rationale": "Considering the overbought condition and recent price action, a pullback to support levels presents an opportunity to enter long positions."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 155.5,
+                "buy_high": 157.5,
+                "sell_low": 172.1,
+                "sell_high": 173.5,
+                "rationale": "Price near 10-day high resistance, overbought conditions may trigger pullback."
+            }
+        },
+        "consensus": {
+            "buy_low": 161.89,
+            "buy_high": 163.83,
+            "sell_low": 172.05,
+            "sell_high": 173.74,
+            "consensus_cv": 0.0408
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 5.02
+    },
+    "OXY": {
+        "close": 56.09,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 54.73,
+                "buy_high": 55.12,
+                "sell_low": 56.09,
+                "sell_high": 56.99,
+                "rationale": "Current price is near resistance, but volume is below average suggesting potential for a pullback to support before continuing upward."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 55.0,
+                "buy_high": 56.0,
+                "sell_low": 57.0,
+                "sell_high": 58.0,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance with neutral RSI."
+            }
+        },
+        "consensus": {
+            "buy_low": 54.87,
+            "buy_high": 55.58,
+            "sell_low": 56.57,
+            "sell_high": 57.52,
+            "consensus_cv": 0.008
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 1.78
+    },
+    "CAG": {
+        "close": 14.81,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 14.39,
+                "buy_high": 14.78,
+                "sell_low": 15.08,
+                "sell_high": 15.66,
+                "rationale": "Entering a long position near the 10-day support level and taking profit near the recent resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 14.7,
+                "buy_high": 14.8,
+                "sell_low": 15.0,
+                "sell_high": 15.1,
+                "rationale": "Buy near 10-day low support, sell near 20-day SMA resistance."
+            }
+        },
+        "consensus": {
+            "buy_low": 14.55,
+            "buy_high": 14.79,
+            "sell_low": 15.04,
+            "sell_high": 15.36,
+            "consensus_cv": 0.0027
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 1.69
+    },
+    "VTRS": {
+        "close": 19.76,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 19.4,
+                "buy_high": 19.65,
+                "sell_low": 20.0,
+                "sell_high": 20.3,
+                "rationale": "Current price near support with positive technical indicators suggesting a potential bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 19.65,
+                "buy_high": 19.7,
+                "sell_low": 20.2,
+                "sell_high": 20.25,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance with neutral RSI."
+            }
+        },
+        "consensus": {
+            "buy_low": 19.53,
+            "buy_high": 19.68,
+            "sell_low": 20.11,
+            "sell_high": 20.27,
+            "consensus_cv": 0.005
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 2.18
+    },
+    "SCHF": {
+        "close": 26.48,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 26.14,
+                "buy_high": 26.36,
+                "sell_low": 26.5,
+                "sell_high": 26.7,
+                "rationale": "Given the recent price action and technical indicators, a long position is favorable near support with an eye on resistance for taking profits."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 25.91,
+                "buy_high": 26.26,
+                "sell_low": 26.52,
+                "sell_high": 26.7,
+                "rationale": "Buy near 10-day low support at $25.91, sell near 10-day high resistance at $26.52, with positive momentum but below-average volume."
+            }
+        },
+        "consensus": {
+            "buy_low": 26.02,
+            "buy_high": 26.31,
+            "sell_low": 26.51,
+            "sell_high": 26.7,
+            "consensus_cv": 0.0019
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.76
+    },
+    "MNST": {
+        "close": 43.68,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 42.68,
+                "buy_high": 43.18,
+                "sell_low": 43.78,
+                "sell_high": 44.18,
+                "rationale": "Considering recent price action and technical indicators, a long position is favorable near support with an eye on resistance for taking profits."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 42.75,
+                "buy_high": 43.0,
+                "sell_low": 44.0,
+                "sell_high": 45.0,
+                "rationale": "Price near support (20-day SMA and 10-day low), low RSI (44.9) and Bollinger %B (0.38) suggest potential upside from oversold conditions."
+            }
+        },
+        "consensus": {
+            "buy_low": 42.72,
+            "buy_high": 43.09,
+            "sell_low": 43.9,
+            "sell_high": 44.61,
+            "consensus_cv": 0.0025
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 1.88
+    }
+}
