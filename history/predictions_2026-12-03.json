@@ -4690,5 +4690,33 @@
         },
         "signal": "ACTIVE",
         "upside_pct": 1.97
+    },
+    "FLG": {
+        "close": 10.03,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 9.82,
+                "buy_high": 10.03,
+                "sell_low": 10.04,
+                "sell_high": 10.23,
+                "rationale": "Current price near support and oversold conditions suggest a potential bounce."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 9.81,
+                "buy_high": 10.33,
+                "sell_low": 10.4,
+                "sell_high": 10.5,
+                "rationale": "Price near 10-day low support and oversold conditions (RSI 44.3, Bollinger %B 0.15) suggests a potential bounce, with resistance near the 10-day high."
+            }
+        },
+        "consensus": {
+            "buy_low": 9.81,
+            "buy_high": 10.19,
+            "sell_low": 10.23,
+            "sell_high": 10.37,
+            "consensus_cv": 0.0176
+        },
+        "signal": "SKIP",
+        "upside_pct": 0.39
     }
 }
