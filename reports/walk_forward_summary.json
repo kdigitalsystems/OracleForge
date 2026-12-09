@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-08T02:16:53",
+    "generated_at": "2026-12-08T22:18:59",
     "train_window": 20,
     "test_window": 5,
     "min_train_trades": 30,
@@ -472,12 +472,12 @@
                 "sample_adequate": true
             },
             "test_stats": {
-                "n": 126,
-                "mean": -0.1928,
-                "std": 5.1235,
-                "t_stat": -0.422,
-                "ci95_low": -1.0874,
-                "ci95_high": 0.7018,
+                "n": 127,
+                "mean": -0.2449,
+                "std": 5.1368,
+                "t_stat": -0.537,
+                "ci95_low": -1.1383,
+                "ci95_high": 0.6485,
                 "significant": false,
                 "sample_adequate": true
             }
@@ -507,12 +507,12 @@
                 "sample_adequate": true
             },
             "test_stats": {
-                "n": 96,
-                "mean": 3.7685,
-                "std": 3.7956,
-                "t_stat": 9.728,
-                "ci95_low": 3.0092,
-                "ci95_high": 4.5277,
+                "n": 97,
+                "mean": 3.5971,
+                "std": 4.136,
+                "t_stat": 8.565,
+                "ci95_low": 2.774,
+                "ci95_high": 4.4201,
                 "significant": true,
                 "sample_adequate": true
             }
@@ -542,28 +542,63 @@
                 "sample_adequate": true
             },
             "test_stats": {
-                "n": 7,
-                "mean": -0.8777,
-                "std": 6.234,
-                "t_stat": -0.373,
-                "ci95_low": -5.4959,
-                "ci95_high": 3.7405,
+                "n": 13,
+                "mean": -2.7935,
+                "std": 6.1274,
+                "t_stat": -1.644,
+                "ci95_low": -6.1244,
+                "ci95_high": 0.5374,
+                "significant": false,
+                "sample_adequate": false
+            }
+        },
+        {
+            "train": [
+                "2026-11-06",
+                "2026-12-04"
+            ],
+            "test": [
+                "2026-12-07",
+                "2026-12-07"
+            ],
+            "selected_params": {
+                "stop_loss_pct": 0.93,
+                "max_hold_days": 30,
+                "min_upside_pct": 2.5
+            },
+            "train_stats": {
+                "n": 152,
+                "mean": 0.7927,
+                "std": 6.4347,
+                "t_stat": 1.519,
+                "ci95_low": -0.2302,
+                "ci95_high": 1.8157,
+                "significant": false,
+                "sample_adequate": true
+            },
+            "test_stats": {
+                "n": 0,
+                "mean": 0.0,
+                "std": 0.0,
+                "t_stat": null,
+                "ci95_low": null,
+                "ci95_high": null,
                 "significant": false,
                 "sample_adequate": false
             }
         }
     ],
     "summary": {
-        "windows": 16,
+        "windows": 17,
         "validation_windows": 13,
-        "validation_trades": 658,
-        "avg_validation_return_pct": 0.9772,
+        "validation_trades": 666,
+        "avg_validation_return_pct": 0.8126,
         "positive_windows": 8
     },
     "latest_recommendation": {
         "train": [
-            "2026-11-06",
-            "2026-12-04"
+            "2026-11-09",
+            "2026-12-07"
         ],
         "selected_params": {
             "stop_loss_pct": 0.93,
@@ -571,12 +606,12 @@
             "min_upside_pct": 2.5
         },
         "train_stats": {
-            "n": 152,
-            "mean": 0.7927,
-            "std": 6.4347,
-            "t_stat": 1.519,
-            "ci95_low": -0.2302,
-            "ci95_high": 1.8157,
+            "n": 150,
+            "mean": 0.5886,
+            "std": 6.4902,
+            "t_stat": 1.111,
+            "ci95_low": -0.4501,
+            "ci95_high": 1.6272,
             "significant": false,
             "sample_adequate": true
         }
