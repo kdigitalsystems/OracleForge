@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-14T04:49:36",
+    "generated_at": "2026-12-14T21:59:37",
     "method": "live-rules replay of stored ACTIVE signals",
     "params": {
         "stop_loss_pct": 0.95,
@@ -111,21 +111,22 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
     ],
-    "days_in_history": 104,
-    "last_session": "2026-12-11",
+    "days_in_history": 105,
+    "last_session": "2026-12-14",
     "strategy": {
-        "trades": 1237,
+        "trades": 1255,
         "open_positions": 95,
-        "win_rate": 0.6354,
-        "avg_return_pct": 0.1653,
-        "avg_win_pct": 3.7815,
-        "avg_loss_pct": 6.1371,
-        "profit_factor": 1.074,
+        "win_rate": 0.6303,
+        "avg_return_pct": 0.1052,
+        "avg_win_pct": 3.7782,
+        "avg_loss_pct": 6.1563,
+        "profit_factor": 1.046,
         "max_consecutive_losses": 10,
-        "avg_sessions_held": 4.2183,
-        "total_pnl_usd": 4.09,
+        "avg_sessions_held": 4.2127,
+        "total_pnl_usd": 2.64,
         "by_exit_reason": {
             "max_hold": {
                 "trades": 58,
@@ -133,38 +134,38 @@
                 "total_pnl_usd": -0.67
             },
             "stop": {
-                "trades": 420,
-                "avg_return_pct": -6.3555,
-                "total_pnl_usd": -53.39
+                "trades": 433,
+                "avg_return_pct": -6.3696,
+                "total_pnl_usd": -55.16
             },
             "target": {
-                "trades": 759,
-                "avg_return_pct": 3.8302,
-                "total_pnl_usd": 58.14
+                "trades": 764,
+                "avg_return_pct": 3.8265,
+                "total_pnl_usd": 58.47
             }
         },
         "significance": {
-            "n": 1237,
-            "mean": 0.1653,
-            "std": 5.3574,
-            "t_stat": 1.085,
-            "ci95_low": -0.1333,
-            "ci95_high": 0.4638,
+            "n": 1255,
+            "mean": 0.1052,
+            "std": 5.3758,
+            "t_stat": 0.693,
+            "ci95_low": -0.1923,
+            "ci95_high": 0.4026,
             "significant": false,
             "sample_adequate": true
         }
     },
     "strategy_as_booked": {
-        "trades": 1237,
+        "trades": 1255,
         "open_positions": 95,
-        "win_rate": 0.6273,
-        "avg_return_pct": -0.0801,
-        "avg_win_pct": 3.7835,
-        "avg_loss_pct": 6.5838,
-        "profit_factor": 0.967,
+        "win_rate": 0.6223,
+        "avg_return_pct": -0.1424,
+        "avg_win_pct": 3.7801,
+        "avg_loss_pct": 6.6055,
+        "profit_factor": 0.943,
         "max_consecutive_losses": 10,
-        "avg_sessions_held": 4.2183,
-        "total_pnl_usd": -1.98,
+        "avg_sessions_held": 4.2127,
+        "total_pnl_usd": -3.57,
         "by_exit_reason": {
             "max_hold": {
                 "trades": 58,
@@ -172,77 +173,77 @@
                 "total_pnl_usd": -0.93
             },
             "stop": {
-                "trades": 420,
-                "avg_return_pct": -7.0475,
-                "total_pnl_usd": -59.2
+                "trades": 433,
+                "avg_return_pct": -7.0573,
+                "total_pnl_usd": -61.12
             },
             "target": {
-                "trades": 759,
-                "avg_return_pct": 3.8302,
-                "total_pnl_usd": 58.14
+                "trades": 764,
+                "avg_return_pct": 3.8265,
+                "total_pnl_usd": 58.47
             }
         },
         "significance": {
-            "n": 1237,
-            "mean": -0.0801,
-            "std": 5.5383,
-            "t_stat": -0.509,
-            "ci95_low": -0.3888,
-            "ci95_high": 0.2285,
+            "n": 1255,
+            "mean": -0.1424,
+            "std": 5.5589,
+            "t_stat": -0.908,
+            "ci95_low": -0.45,
+            "ci95_high": 0.1651,
             "significant": false,
             "sample_adequate": true
         }
     },
     "orders": {
-        "filled": 1332,
-        "unfilled": 1350,
-        "skipped_already_held": 1436,
+        "filled": 1350,
+        "unfilled": 1361,
+        "skipped_already_held": 1478,
         "missing_bars": 1
     },
     "benchmark": {
         "strategy": {
-            "n": 1237,
-            "mean": 0.1653,
-            "std": 5.3574,
-            "t_stat": 1.085,
-            "ci95_low": -0.1333,
-            "ci95_high": 0.4638,
+            "n": 1255,
+            "mean": 0.1052,
+            "std": 5.3758,
+            "t_stat": 0.693,
+            "ci95_low": -0.1923,
+            "ci95_high": 0.4026,
             "significant": false,
             "sample_adequate": true
         },
         "buy_hold_same_window": {
-            "n": 1237,
-            "mean": -0.577,
-            "std": 5.7739,
-            "t_stat": -3.515,
-            "ci95_low": -0.8988,
-            "ci95_high": -0.2552,
+            "n": 1255,
+            "mean": -0.6641,
+            "std": 5.8048,
+            "t_stat": -4.053,
+            "ci95_low": -0.9853,
+            "ci95_high": -0.3429,
             "significant": true,
             "sample_adequate": true
         },
         "edge_vs_buy_hold": {
-            "n": 1237,
-            "mean": 0.7423,
-            "std": 2.5307,
-            "t_stat": 10.316,
-            "ci95_low": 0.6012,
-            "ci95_high": 0.8833,
+            "n": 1255,
+            "mean": 0.7693,
+            "std": 2.5366,
+            "t_stat": 10.744,
+            "ci95_low": 0.6289,
+            "ci95_high": 0.9096,
             "significant": true,
             "sample_adequate": true
         }
     },
     "by_model": {
         "deepseek-r1:8b": {
-            "trades": 3143,
-            "open_positions": 133,
-            "win_rate": 0.6828,
-            "avg_return_pct": 0.1788,
-            "avg_win_pct": 3.0013,
-            "avg_loss_pct": 5.9084,
-            "profit_factor": 1.096,
+            "trades": 3164,
+            "open_positions": 142,
+            "win_rate": 0.6802,
+            "avg_return_pct": 0.1479,
+            "avg_win_pct": 2.9993,
+            "avg_loss_pct": 5.9272,
+            "profit_factor": 1.078,
             "max_consecutive_losses": 12,
-            "avg_sessions_held": 4.2291,
-            "total_pnl_usd": 11.24,
+            "avg_sessions_held": 4.2301,
+            "total_pnl_usd": 9.36,
             "by_exit_reason": {
                 "max_hold": {
                     "trades": 226,
@@ -250,23 +251,23 @@
                     "total_pnl_usd": -2.8
                 },
                 "stop": {
-                    "trades": 856,
-                    "avg_return_pct": -6.4838,
-                    "total_pnl_usd": -111.0
+                    "trades": 871,
+                    "avg_return_pct": -6.4957,
+                    "total_pnl_usd": -113.15
                 },
                 "target": {
-                    "trades": 2061,
-                    "avg_return_pct": 3.0335,
-                    "total_pnl_usd": 125.04
+                    "trades": 2067,
+                    "avg_return_pct": 3.0314,
+                    "total_pnl_usd": 125.32
                 }
             },
             "significance": {
-                "n": 3143,
-                "mean": 0.1788,
-                "std": 6.0107,
-                "t_stat": 1.667,
-                "ci95_low": -0.0314,
-                "ci95_high": 0.3889,
+                "n": 3164,
+                "mean": 0.1479,
+                "std": 6.0161,
+                "t_stat": 1.383,
+                "ci95_low": -0.0617,
+                "ci95_high": 0.3576,
                 "significant": false,
                 "sample_adequate": true
             }
@@ -389,16 +390,16 @@
             }
         },
         "qwen2.5:14b-instruct-q4_K_M": {
-            "trades": 3445,
-            "open_positions": 139,
-            "win_rate": 0.7181,
-            "avg_return_pct": 0.0745,
-            "avg_win_pct": 2.4322,
-            "avg_loss_pct": 5.9387,
-            "profit_factor": 1.045,
+            "trades": 3483,
+            "open_positions": 135,
+            "win_rate": 0.7149,
+            "avg_return_pct": 0.0386,
+            "avg_win_pct": 2.4275,
+            "avg_loss_pct": 5.9579,
+            "profit_factor": 1.023,
             "max_consecutive_losses": 9,
-            "avg_sessions_held": 3.7051,
-            "total_pnl_usd": 5.13,
+            "avg_sessions_held": 3.7115,
+            "total_pnl_usd": 2.69,
             "by_exit_reason": {
                 "max_hold": {
                     "trades": 188,
@@ -406,23 +407,23 @@
                     "total_pnl_usd": -3.94
                 },
                 "stop": {
-                    "trades": 840,
-                    "avg_return_pct": -6.507,
-                    "total_pnl_usd": -109.32
+                    "trades": 862,
+                    "avg_return_pct": -6.5146,
+                    "total_pnl_usd": -112.31
                 },
                 "target": {
-                    "trades": 2417,
-                    "avg_return_pct": 2.4491,
-                    "total_pnl_usd": 118.39
+                    "trades": 2433,
+                    "avg_return_pct": 2.4442,
+                    "total_pnl_usd": 118.94
                 }
             },
             "significance": {
-                "n": 3445,
-                "mean": 0.0745,
-                "std": 4.3958,
-                "t_stat": 0.995,
-                "ci95_low": -0.0723,
-                "ci95_high": 0.2213,
+                "n": 3483,
+                "mean": 0.0386,
+                "std": 4.4125,
+                "t_stat": 0.516,
+                "ci95_low": -0.108,
+                "ci95_high": 0.1851,
                 "significant": false,
                 "sample_adequate": true
             }
@@ -430,42 +431,42 @@
     },
     "selection": {
         "ACTIVE": {
-            "n": 4118,
-            "mean": -0.0648,
-            "std": 2.1429,
-            "t_stat": -1.942,
-            "ci95_low": -0.1303,
-            "ci95_high": 0.0006,
-            "significant": false,
+            "n": 4189,
+            "mean": -0.0878,
+            "std": 2.1415,
+            "t_stat": -2.653,
+            "ci95_low": -0.1526,
+            "ci95_high": -0.0229,
+            "significant": true,
             "sample_adequate": true
         },
         "SKIP": {
-            "n": 12164,
-            "mean": 0.0008,
-            "std": 1.8091,
-            "t_stat": 0.048,
-            "ci95_low": -0.0314,
-            "ci95_high": 0.0329,
+            "n": 12238,
+            "mean": -0.0056,
+            "std": 1.809,
+            "t_stat": -0.342,
+            "ci95_low": -0.0376,
+            "ci95_high": 0.0265,
             "significant": false,
             "sample_adequate": true
         },
         "STALE": {
-            "n": 676,
-            "mean": -0.0875,
-            "std": 1.7298,
-            "t_stat": -1.315,
-            "ci95_low": -0.2179,
-            "ci95_high": 0.0429,
+            "n": 681,
+            "mean": -0.0909,
+            "std": 1.7254,
+            "t_stat": -1.374,
+            "ci95_low": -0.2205,
+            "ci95_high": 0.0387,
             "significant": false,
             "sample_adequate": true
         }
     },
     "calibration": {
         "live_trades_in_window": 678,
-        "simulated_trades_in_window": 1237,
+        "simulated_trades_in_window": 1255,
         "matched": 521,
         "live_only": 157,
-        "simulated_only": 716,
+        "simulated_only": 734,
         "same_win_loss": 479,
         "agreement_rate": 0.9194,
         "avg_live_return_pct": 0.3848,
