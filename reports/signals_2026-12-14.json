@@ -1,6 +1,6 @@
 {
     "date": "2026-12-14",
-    "generated_at": "2026-12-14T21:59:28",
+    "generated_at": "2026-12-15T10:55:50",
     "config": {
         "min_upside_pct": 1.5,
         "min_range_width_pct": 0.5,
@@ -10,12 +10,23 @@
         "max_consensus_cv": 0.1
     },
     "summary": {
-        "total": 152,
-        "active": 83,
-        "skip": 66,
+        "total": 154,
+        "active": 84,
+        "skip": 67,
         "stale": 3
     },
     "active": [
+        {
+            "ticker": "UNG",
+            "close": 10.9,
+            "buy_low": 10.06,
+            "buy_high": 10.23,
+            "sell_low": 11.1,
+            "sell_high": 11.22,
+            "upside_pct": 8.5,
+            "consensus_cv": 0.0439,
+            "signal": "ACTIVE"
+        },
         {
             "ticker": "RF",
             "close": 23.93,
@@ -984,6 +995,17 @@
             "sell_high": 688.91,
             "upside_pct": 1.9,
             "consensus_cv": 0.0108,
+            "signal": "SKIP"
+        },
+        {
+            "ticker": "TTD",
+            "close": 14.81,
+            "buy_low": 13.92,
+            "buy_high": 14.87,
+            "sell_low": 15.14,
+            "sell_high": 16.08,
+            "upside_pct": 1.82,
+            "consensus_cv": 0.0099,
             "signal": "SKIP"
         },
         {

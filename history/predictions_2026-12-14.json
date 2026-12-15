@@ -4243,5 +4243,61 @@
         "consensus": null,
         "signal": "SKIP",
         "upside_pct": null
+    },
+    "UNG": {
+        "close": 10.9,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 10.45,
+                "buy_high": 10.7,
+                "sell_low": 11.2,
+                "sell_high": 11.35,
+                "rationale": "Considering the overbought condition and recent price action, a pullback to support levels is likely before further resistance is tested."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 9.7,
+                "buy_high": 9.8,
+                "sell_low": 11.0,
+                "sell_high": 11.1,
+                "rationale": "Buy near 10-day low support, sell near 10-day high resistance with overbought conditions."
+            }
+        },
+        "consensus": {
+            "buy_low": 10.06,
+            "buy_high": 10.23,
+            "sell_low": 11.1,
+            "sell_high": 11.22,
+            "consensus_cv": 0.0439
+        },
+        "signal": "ACTIVE",
+        "upside_pct": 8.5
+    },
+    "TTD": {
+        "close": 14.81,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 14.56,
+                "buy_high": 14.78,
+                "sell_low": 15.3,
+                "sell_high": 15.95,
+                "rationale": "Current price near support with bullish news, setting entry and exit points accordingly."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 13.33,
+                "buy_high": 14.96,
+                "sell_low": 15.0,
+                "sell_high": 16.19,
+                "rationale": "Buy near 10-day low support ($13.33) and 20-day SMA ($14.96), sell near 10-day high resistance ($16.19) with cautious view due to below-average volume."
+            }
+        },
+        "consensus": {
+            "buy_low": 13.92,
+            "buy_high": 14.87,
+            "sell_low": 15.14,
+            "sell_high": 16.08,
+            "consensus_cv": 0.0099
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.82
     }
 }
