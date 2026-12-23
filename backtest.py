@@ -314,7 +314,13 @@ def consensus_source(min_upside_pct: float | None = None):
 def model_source(model_name: str):
     """Every non-fallback range one model produced, traded on its own."""
     def source(entry: dict):
-        return extract_model_predictions(entry).get(model_name)
+        pred = extract_model_predictions(entry).get(model_name)
+        # Fallback ranges are synthetic placeholders written when a model
+        # failed; counting them credited deepseek and qwen with edge their
+        # forecasts never produced (47% and 20% of their ranges).
+        if not pred or pred.get('fallback'):
+            return None
+        return pred
     return source
 
 

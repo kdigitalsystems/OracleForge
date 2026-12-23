@@ -330,6 +330,22 @@ class AttributionExclusionTests(unittest.TestCase):
         self.assertEqual(report['excluded'], {'count': 1, 'recorded_pnl_usd': -1.9, 'reasons': {'qty_desync': 1}})
 
 
+class ModelSourceTests(unittest.TestCase):
+    RANGE = {'buy_low': 9.0, 'buy_high': 10.0, 'sell_low': 11.0, 'sell_high': 12.0}
+
+    def test_real_range_is_returned(self):
+        entry = {'models': {'m': dict(self.RANGE)}}
+        self.assertEqual(backtest.model_source('m')(entry), self.RANGE)
+
+    def test_fallback_range_is_not_traded(self):
+        entry = {'models': {'m': {**self.RANGE, 'fallback': True}}}
+        self.assertIsNone(backtest.model_source('m')(entry))
+
+    def test_missing_model_or_bad_entry(self):
+        self.assertIsNone(backtest.model_source('m')({'models': {}}))
+        self.assertIsNone(backtest.model_source('m')(None))
+
+
 class ConsensusSourceCapTests(unittest.TestCase):
 
     LEGACY = {'signal': 'ACTIVE', 'close': 100.0, 'upside_pct': 3.96,
