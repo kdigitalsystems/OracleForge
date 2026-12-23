@@ -107,7 +107,9 @@ jobs:
 
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add state/open_orders.json state/shadow_cap.json
+          git add state/open_orders.json
+          # Absent until the first day orders are placed; git add errors on a missing path.
+          if [ -f state/shadow_cap.json ]; then git add state/shadow_cap.json; fi
 
           if git diff --staged --quiet; then
             echo "No new orders placed."
