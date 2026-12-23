@@ -268,7 +268,8 @@ still-forming bar is always left out.
     "max_hold_days": 20,
     "score_decay_per_day": 0.99,
     "trade_score_scale": 0.02,
-    "trade_score_cap": 0.10
+    "trade_score_cap": 0.10,
+    "shadow": {"daily_cap": 50}
 }
 ```
 
@@ -311,6 +312,10 @@ Bridges the morning `--open` job and the evening `--close` job. Schema per ticke
 
 - `sell_order_id` is the single resting profit-target order. The stop-loss is **not** a resting order (`stop_order_id` stays `null`); `stop_limit` records the stop *level* for reference, and the stop is enforced by the end-of-day check in `--close`.
 - `closed: true` is written immediately after `record_sell` to prevent double-recording on crash/retry.
+
+### state/shadow_cap.json
+
+Shadow-only: `--open` logs one record per day (`date`, `cap`, `placed`, `excluded`) of which placed buys a top-`shadow.daily_cap`-by-`upside_pct` cap would have excluded; live orders are never changed. `python shadow_cap.py` reports realized excluded-vs-kept P&L from the trade journal.
 
 ### state/open_positions_meta.json
 
@@ -374,6 +379,7 @@ Discovery picks up every `test_*.py`; CI runs the same command before each night
 | `test_signals` | Consensus weighting, CV disagreement gate, fallback exclusion, signal classification, STALE upside handling, buy limit capped at the close |
 | `test_backtest` | Win/stop/miss simulation, profit factor, avg win/loss %, max consecutive losses, internal field cleanup |
 | `test_forge` | LLM output parsing (incl. inline reasoning blocks), news source order, fallback, caching and source counters, the model health guard (rolling window, purge, abort), fallback tagging, bar fetch window, prior-predictions lookup, RSI/Bollinger/%B/momentum technicals, score updates (decay toward neutral, separate real-trade stream, journal windows), stop-threshold evaluation |
+| `test_shadow_cap` | Shadow daily cap split, ranking, per-date idempotent log, journal join, live orders unchanged |
 | `test_trader` | `record_buy` / `record_sell`, P&L and qty-desync capping, partial vs full exits, EOD stop and max-hold, Alpaca read failures, market-session gate |
 | `test_alpaca_client` | Order request construction, qty flooring, news fetch helper, market calendar and last closed session, order lookup (404 vs error), position parsing |
 | `test_update_tickers` | Leveraged/inverse/VIX fund exclusion, plain-JSON asset fetch (unknown exchange codes), universe shrink guard |

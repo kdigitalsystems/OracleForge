@@ -21,12 +21,21 @@ from trader import get_predicting_models, record_buy, record_sell
 _real_alpaca_client = trader.alpaca_client
 
 
+_real_shadow_file = trader.shadow_cap.SHADOW_CAP_FILE
+_shadow_tmp = None
+
+
 def setUpModule():
+    global _shadow_tmp
     trader.alpaca_client = MagicMock()
+    # run_open logs shadow-cap records; keep them out of the real state/.
+    _shadow_tmp = tempfile.mkdtemp()
+    trader.shadow_cap.SHADOW_CAP_FILE = os.path.join(_shadow_tmp, 'shadow_cap.json')
 
 
 def tearDownModule():
     trader.alpaca_client = _real_alpaca_client
+    trader.shadow_cap.SHADOW_CAP_FILE = _real_shadow_file
 
 
 # ---------------------------------------------------------------------------

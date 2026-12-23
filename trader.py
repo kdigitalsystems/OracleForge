@@ -27,6 +27,7 @@ from datetime import datetime, timedelta
 import pytz
 
 import alpaca_client
+import shadow_cap
 
 ORDER_SUBMIT_DELAY = 0.3   # seconds between order submissions (~200/min limit)
 # The nightly forge runs the evening before the trading day and names its
@@ -299,6 +300,7 @@ def run_open(dry_run: bool = False, protect_only: bool = False) -> None:
         print("  -- DRY RUN: no orders will be placed --")
 
     placed = 0
+    placed_rows: list[dict] = []  # for shadow cap logging only
 
     # --- Place buy orders for ACTIVE tickers ---
     for row in active_rows:
@@ -335,6 +337,7 @@ def run_open(dry_run: bool = False, protect_only: bool = False) -> None:
         if dry_run:
             log(f"DRY BUY {ticker}: DAY limit {qty} shares @ ${buy_high:.2f} (${order_size:.2f})")
             placed += 1
+            placed_rows.append(row)
             continue
 
         try:
@@ -352,11 +355,23 @@ def run_open(dry_run: bool = False, protect_only: bool = False) -> None:
             }
             log(f"BUY {ticker}: DAY limit {qty} shares @ ${buy_high:.2f} (${order_size:.2f}) → order {order.id}")
             placed += 1
+            placed_rows.append(row)
             remaining_bp -= order_size
             save_json(OPEN_ORDERS_FILE, open_orders)  # persist immediately — prevents duplicate orders on crash
             time.sleep(ORDER_SUBMIT_DELAY)
         except Exception as e:
             log(f"[!] Buy order failed for {ticker}: {e}")
+
+    # --- Shadow daily cap: log only, never alters orders. Skipped on dry run
+    # (which records nothing). Any failure here must not affect trading. ---
+    if not dry_run:
+        try:
+            cap = int((cfg.get('shadow') or {}).get('daily_cap', shadow_cap.DEFAULT_DAILY_CAP))
+            rec = shadow_cap.record_shadow_cap(placed_rows, today, cap)
+            if rec:
+                log(f"Shadow cap {cap}: {len(rec['excluded'])} of {len(rec['placed'])} would be excluded")
+        except Exception as e:
+            log(f"[!] Shadow cap logging failed (ignored): {e}")
 
     # --- Place a profit-target sell for held positions that lack one. ---
     # The stop-loss is NOT a resting order: Alpaca permits only one resting sell
