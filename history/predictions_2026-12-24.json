@@ -4561,5 +4561,56 @@
         },
         "signal": "ACTIVE",
         "upside_pct": 2.26
+    },
+    "AG": {
+        "close": 11.41,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 11.24,
+                "buy_high": 11.35,
+                "sell_low": 11.58,
+                "sell_high": 11.7,
+                "rationale": "Fallback range (model output unparseable)",
+                "fallback": true
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 11.0,
+                "buy_high": 11.2,
+                "sell_low": 12.0,
+                "sell_high": 12.33,
+                "rationale": "Buy near 10-day low support, sell near 20-day SMA resistance with board change as potential catalyst."
+            }
+        },
+        "consensus": null,
+        "signal": "SKIP",
+        "upside_pct": null
+    },
+    "ROIV": {
+        "close": 43.6,
+        "models": {
+            "qwen2.5:14b-instruct-q4_K_M": {
+                "buy_low": 42.0,
+                "buy_high": 43.17,
+                "sell_low": 43.6,
+                "sell_high": 45.0,
+                "rationale": "Considering recent price action and technical indicators, a long position is justified near support with an aim to take profit near resistance."
+            },
+            "deepseek-r1:8b": {
+                "buy_low": 43.08,
+                "buy_high": 43.6,
+                "sell_low": 44.04,
+                "sell_high": 44.64,
+                "rationale": "Buy near 20-day SMA support, sell near 10-day high but cautious due to overbought RSI and bearish news."
+            }
+        },
+        "consensus": {
+            "buy_low": 42.56,
+            "buy_high": 43.39,
+            "sell_low": 43.83,
+            "sell_high": 44.81,
+            "consensus_cv": 0.005
+        },
+        "signal": "SKIP",
+        "upside_pct": 1.01
     }
 }

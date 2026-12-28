@@ -1,6 +1,6 @@
 {
     "date": "2026-12-24",
-    "generated_at": "2026-12-24T22:10:43",
+    "generated_at": "2026-12-28T03:54:56",
     "config": {
         "min_upside_pct": 1.5,
         "min_range_width_pct": 0.5,
@@ -10,9 +10,9 @@
         "max_consensus_cv": 0.1
     },
     "summary": {
-        "total": 165,
+        "total": 167,
         "active": 64,
-        "skip": 84,
+        "skip": 86,
         "stale": 17
     },
     "active": [
@@ -1042,6 +1042,17 @@
             "signal": "SKIP"
         },
         {
+            "ticker": "ROIV",
+            "close": 43.6,
+            "buy_low": 42.56,
+            "buy_high": 43.39,
+            "sell_low": 43.83,
+            "sell_high": 44.81,
+            "upside_pct": 1.01,
+            "consensus_cv": 0.005,
+            "signal": "SKIP"
+        },
+        {
             "ticker": "HBAN",
             "close": 13.58,
             "buy_low": 13.0,
@@ -1638,6 +1649,17 @@
         {
             "ticker": "ACI",
             "close": 11.09,
+            "buy_low": null,
+            "buy_high": null,
+            "sell_low": null,
+            "sell_high": null,
+            "upside_pct": null,
+            "consensus_cv": null,
+            "signal": "SKIP"
+        },
+        {
+            "ticker": "AG",
+            "close": 11.41,
             "buy_low": null,
             "buy_high": null,
             "sell_low": null,
