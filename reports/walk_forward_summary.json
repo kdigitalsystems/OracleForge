@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-28T03:55:05",
+    "generated_at": "2026-12-28T22:09:21",
     "train_window": 20,
     "test_window": 5,
     "min_train_trades": 30,
@@ -577,13 +577,13 @@
                 "sample_adequate": true
             },
             "test_stats": {
-                "n": 55,
-                "mean": -1.8785,
-                "std": 6.5609,
-                "t_stat": -2.123,
-                "ci95_low": -3.6124,
-                "ci95_high": -0.1445,
-                "significant": true,
+                "n": 56,
+                "mean": -1.6241,
+                "std": 6.7739,
+                "t_stat": -1.794,
+                "ci95_low": -3.3983,
+                "ci95_high": 0.1501,
+                "significant": false,
                 "sample_adequate": true
             }
         },
@@ -629,7 +629,7 @@
             ],
             "test": [
                 "2026-12-21",
-                "2026-12-23"
+                "2026-12-24"
             ],
             "selected_params": {
                 "stop_loss_pct": 0.93,
@@ -661,14 +661,14 @@
     "summary": {
         "windows": 19,
         "validation_windows": 15,
-        "validation_trades": 813,
-        "avg_validation_return_pct": 0.8099,
+        "validation_trades": 814,
+        "avg_validation_return_pct": 0.8269,
         "positive_windows": 9
     },
     "latest_recommendation": {
         "train": [
-            "2026-11-25",
-            "2026-12-23"
+            "2026-11-27",
+            "2026-12-24"
         ],
         "selected_params": {
             "stop_loss_pct": 0.93,
@@ -676,12 +676,12 @@
             "min_upside_pct": 4.0
         },
         "train_stats": {
-            "n": 68,
-            "mean": 0.0872,
-            "std": 6.4768,
-            "t_stat": 0.111,
-            "ci95_low": -1.4523,
-            "ci95_high": 1.6266,
+            "n": 72,
+            "mean": 0.2561,
+            "std": 6.3458,
+            "t_stat": 0.342,
+            "ci95_low": -1.2097,
+            "ci95_high": 1.7219,
             "significant": false,
             "sample_adequate": true
         }
