@@ -193,6 +193,8 @@ The self-hosted runners are registered at the organization level (shared with ot
 `backtest.py` replays every stored signal day under the **live trading rules** and reports
 what the strategy would have made, so its numbers are comparable with the live journal.
 
+The report's **Vs random picks** line draws, for each day, as many random names as were ACTIVE, trades each with its own stored limits, and compares the two paired by entry date. Read it before trusting any headline return: trade-level statistics overstate confidence because picks within a day move together.
+
 ```bash
 python3 backtest.py                                    # all history
 python3 backtest.py --from-date 2026-07-01             # bounded window (inclusive)
@@ -269,7 +271,7 @@ still-forming bar is always left out.
     "score_decay_per_day": 0.99,
     "trade_score_scale": 0.02,
     "trade_score_cap": 0.10,
-    "shadow": {"daily_cap": 50}
+    "shadow": {"daily_cap": 20}
 }
 ```
 

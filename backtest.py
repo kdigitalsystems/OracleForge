@@ -15,6 +15,7 @@ import bisect
 import itertools
 import math
 import os
+import random
 import statistics
 from collections import defaultdict
 from datetime import datetime, timedelta
@@ -49,6 +50,7 @@ BENCHMARK_TICKER = 'SPY'
 ET = ZoneInfo('America/New_York')
 DEFAULT_ORDER_USD = 2.0
 DEFAULT_TRADING_CONFIG = {'stop_loss_pct': 0.95, 'max_hold_days': 20, 'max_per_trade_usd': DEFAULT_ORDER_USD}
+RANDOM_BASELINE_SEEDS = 200
 MIN_ADEQUATE_SAMPLE = 30   # trades below this -> treat metrics as not yet trustworthy
 T_CRIT_95 = 1.96           # ~95% two-sided (normal approx; conservative for small n)
 # Execution parameters plus a tighter upside filter: all applicable to the
@@ -535,6 +537,73 @@ def selection_diagnostic(signal_days: list[dict], bars: dict[str, dict[str, dict
     return {sig: _stats(v) for sig, v in sorted(by_signal.items())}
 
 
+def _mean_by_entry_date(trades: list[dict]) -> dict[str, float]:
+    by_date: dict[str, list] = defaultdict(list)
+    for t in trades:
+        if t['exit_reason'] != 'open':
+            by_date[t['entry_date']].append(t['return_pct'])
+    return {d: statistics.fmean(v) for d, v in by_date.items()}
+
+
+def random_pick_baseline(signal_days: list[dict], bars: dict, sessions: list[str],
+                         stop_loss_pct: float, max_hold_days: int,
+                         seeds: int = RANDOM_BASELINE_SEEDS) -> dict:
+    """Do the ACTIVE picks beat random ones under identical rules?
+
+    Each seed draws, per signal day, as many tickers as were ACTIVE from all
+    that have a stored consensus, and trades each with its OWN stored limits.
+    Picks within a day move together, so the comparison is paired by entry
+    date and the interval is a bootstrap over dates, not over trades.
+    """
+    source = consensus_source()
+    pools = []   # (day, number of real picks, tickers that could have been picked)
+    for day in signal_days:
+        entries = {t: {**e, 'signal': 'ACTIVE'} for t, e in day['predictions'].items()
+                   if isinstance(e, dict)}
+        k = sum(1 for e in day['predictions'].values() if source(e))
+        pools.append((day, k, {t: e for t, e in entries.items() if source(e)}))
+
+    def run(days):
+        trades = simulate_strategy(days, bars, sessions, source,
+                                   stop_loss_pct, max_hold_days)['trades']
+        closed = [t['return_pct'] for t in trades if t['exit_reason'] != 'open']
+        return closed, _mean_by_entry_date(trades)
+
+    real, real_by_date = run(signal_days)
+    random_means: list[float] = []
+    random_by_date: dict[str, list] = defaultdict(list)
+    for seed in range(seeds):
+        rng = random.Random(seed)
+        days = [{**day, 'predictions': {t: pool[t] for t in rng.sample(sorted(pool), min(k, len(pool)))}}
+                for day, k, pool in pools]
+        closed, by_date = run(days)
+        if closed:
+            random_means.append(statistics.fmean(closed))
+        for d, v in by_date.items():
+            random_by_date[d].append(v)
+
+    diffs = [real_by_date[d] - statistics.fmean(random_by_date[d])
+             for d in sorted(real_by_date) if random_by_date.get(d)]
+    if not real or not random_means or len(diffs) < 2:
+        return {'dates': len(diffs)}
+
+    boot = random.Random(0)
+    resampled = sorted(statistics.fmean(boot.choices(diffs, k=len(diffs))) for _ in range(5000))
+    low, high = resampled[int(0.025 * len(resampled))], resampled[int(0.975 * len(resampled)) - 1]
+    real_mean = statistics.fmean(real)
+    return {
+        'seeds': seeds,
+        'dates': len(diffs),
+        'active_mean_pct': round(real_mean, 4),
+        'random_mean_pct': round(statistics.fmean(random_means), 4),
+        'seeds_at_or_above_active': sum(m >= real_mean for m in random_means),
+        'paired_diff_pct': round(statistics.fmean(diffs), 4),
+        'ci95_low': round(low, 4),
+        'ci95_high': round(high, 4),
+        'beats_random': low > 0,
+    }
+
+
 def _all_tickers(signal_days: list[dict]) -> list[str]:
     return sorted({t for day in signal_days for t in day['predictions']})
 
@@ -593,6 +662,8 @@ def run_backtest(dates: list[str], stop_loss_pct: float | None = None,
             'edge_vs_buy_hold': _stats(edge),
         },
         'by_model': by_model,
+        'random_baseline': random_pick_baseline(signal_days, bars, sessions,
+                                                stop_loss_pct, max_hold_days),
         'selection': selection_diagnostic(signal_days, bars),
         'calibration': calibrate_against_journal(trades, load_json(JOURNAL_FILE, [])),
         'trades': trades,
@@ -717,6 +788,14 @@ def print_backtest_summary(report: dict) -> None:
     print(_fmt_stats_line('Strategy', b['strategy']))
     print(_fmt_stats_line('Buy & hold', b['buy_hold_same_window']))
     print(_fmt_stats_line('Edge', b['edge_vs_buy_hold']))
+
+    r = report.get('random_baseline') or {}
+    if r.get('seeds'):
+        verdict = 'beats random' if r['beats_random'] else 'NOT shown to beat random'
+        print(f"\nVs random picks (same count per day, own limits, {r['seeds']} seeds, "
+              f"{r['dates']} entry dates): ACTIVE {r['active_mean_pct']:+.3f}% vs random "
+              f"{r['random_mean_pct']:+.3f}%; paired by date {r['paired_diff_pct']:+.3f}% "
+              f"95%CI [{r['ci95_low']:+.3f}, {r['ci95_high']:+.3f}] -> {verdict}")
 
     print('\nBy model (each model\'s own ranges, same rules):')
     for model, s in report['by_model'].items():

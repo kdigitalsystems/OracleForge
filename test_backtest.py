@@ -346,6 +346,32 @@ class ModelSourceTests(unittest.TestCase):
         self.assertIsNone(backtest.model_source('m')(None))
 
 
+class RandomPickBaselineTests(unittest.TestCase):
+    UP = (100, 106, 99, 105)
+
+    def _run(self, **kw):
+        # AAA (the ACTIVE pick) reaches its target; BBB (SKIP) stops out.
+        down = (100, 100, 90, 90)
+        bars = {'AAA': _bars(FLAT, self.UP, FLAT, self.UP, FLAT),
+                'BBB': _bars(FLAT, down, down, down, down)}
+        days = [_day('2026-01-02', SESSIONS[0], AAA='ACTIVE', BBB='SKIP'),
+                _day('2026-01-06', SESSIONS[2], AAA='ACTIVE', BBB='SKIP')]
+        return backtest.random_pick_baseline(days, bars, SESSIONS, 0.95, 15, **kw)
+
+    def test_good_picks_beat_random(self):
+        out = self._run(seeds=50)
+        self.assertEqual(out['dates'], 2)
+        self.assertGreater(out['paired_diff_pct'], 0)
+        self.assertGreater(out['active_mean_pct'], out['random_mean_pct'])
+
+    def test_deterministic(self):
+        self.assertEqual(self._run(seeds=20), self._run(seeds=20))
+
+    def test_too_few_dates_reports_no_verdict(self):
+        out = backtest.random_pick_baseline([], {}, SESSIONS, 0.95, 15, seeds=5)
+        self.assertEqual(out, {'dates': 0})
+
+
 class ConsensusSourceCapTests(unittest.TestCase):
 
     LEGACY = {'signal': 'ACTIVE', 'close': 100.0, 'upside_pct': 3.96,

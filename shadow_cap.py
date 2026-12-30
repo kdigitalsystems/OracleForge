@@ -15,7 +15,7 @@ import os
 
 SHADOW_CAP_FILE = 'state/shadow_cap.json'
 TRADE_JOURNAL_FILE = 'history/trade_journal.json'
-DEFAULT_DAILY_CAP = 50
+DEFAULT_DAILY_CAP = 20
 
 
 def split_by_cap(rows: list[dict], cap: int) -> tuple[list[str], list[str]]:
