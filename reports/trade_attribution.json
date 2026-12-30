@@ -1,6 +1,6 @@
 {
-    "generated_at": "2026-12-29T04:10:40",
-    "trades": 820,
+    "generated_at": "2026-12-30T01:50:37",
+    "trades": 826,
     "excluded": {
         "count": 83,
         "recorded_pnl_usd": -208.14,
@@ -10,25 +10,25 @@
         }
     },
     "overall": {
-        "wins": 519,
-        "win_rate": 0.6329,
-        "avg_pnl_pct": 0.2682,
-        "total_pnl_pct": 219.9
+        "wins": 523,
+        "win_rate": 0.6332,
+        "avg_pnl_pct": 0.2769,
+        "total_pnl_pct": 228.7
     },
     "by_model": {
         "deepseek-r1:8b": {
-            "trades": 747,
-            "wins": 476,
-            "win_rate": 0.6372,
-            "avg_pnl_pct": 0.3059,
-            "total_pnl_pct": 228.48
+            "trades": 753,
+            "wins": 480,
+            "win_rate": 0.6375,
+            "avg_pnl_pct": 0.3151,
+            "total_pnl_pct": 237.28
         },
         "qwen2.5:14b-instruct-q4_K_M": {
-            "trades": 819,
-            "wins": 518,
-            "win_rate": 0.6325,
-            "avg_pnl_pct": 0.2387,
-            "total_pnl_pct": 195.51
+            "trades": 825,
+            "wins": 522,
+            "win_rate": 0.6327,
+            "avg_pnl_pct": 0.2476,
+            "total_pnl_pct": 204.31
         },
         "llama3.1:8b-instruct-q8_0": {
             "trades": 163,
@@ -138,11 +138,11 @@
             "total_pnl_pct": 22.79
         },
         "KHC": {
-            "trades": 5,
-            "wins": 5,
+            "trades": 6,
+            "wins": 6,
             "win_rate": 1.0,
-            "avg_pnl_pct": 4.052,
-            "total_pnl_pct": 20.26
+            "avg_pnl_pct": 3.5333,
+            "total_pnl_pct": 21.2
         },
         "LYFT": {
             "trades": 6,
@@ -242,6 +242,13 @@
             "avg_pnl_pct": 4.5133,
             "total_pnl_pct": 13.54
         },
+        "BP": {
+            "trades": 8,
+            "wins": 6,
+            "win_rate": 0.75,
+            "avg_pnl_pct": 1.6625,
+            "total_pnl_pct": 13.3
+        },
         "VTRS": {
             "trades": 3,
             "wins": 3,
@@ -325,20 +332,6 @@
             "win_rate": 0.7143,
             "avg_pnl_pct": 1.5129,
             "total_pnl_pct": 10.59
-        },
-        "BP": {
-            "trades": 7,
-            "wins": 5,
-            "win_rate": 0.7143,
-            "avg_pnl_pct": 1.4929,
-            "total_pnl_pct": 10.45
-        },
-        "CDE": {
-            "trades": 3,
-            "wins": 2,
-            "win_rate": 0.6667,
-            "avg_pnl_pct": 3.43,
-            "total_pnl_pct": 10.29
         },
         "ACI": {
             "trades": 3,
@@ -549,6 +542,20 @@
             "win_rate": 1.0,
             "avg_pnl_pct": 2.67,
             "total_pnl_pct": 5.34
+        },
+        "IP": {
+            "trades": 1,
+            "wins": 1,
+            "win_rate": 1.0,
+            "avg_pnl_pct": 5.26,
+            "total_pnl_pct": 5.26
+        },
+        "CDE": {
+            "trades": 4,
+            "wins": 2,
+            "win_rate": 0.5,
+            "avg_pnl_pct": 1.3075,
+            "total_pnl_pct": 5.23
         },
         "ROL": {
             "trades": 2,
@@ -900,11 +907,11 @@
             "avg_pnl_pct": 1.93,
             "total_pnl_pct": 1.93
         },
-        "VICI": {
-            "trades": 1,
-            "wins": 1,
-            "win_rate": 1.0,
-            "avg_pnl_pct": 1.92,
+        "DOW": {
+            "trades": 9,
+            "wins": 6,
+            "win_rate": 0.6667,
+            "avg_pnl_pct": 0.2133,
             "total_pnl_pct": 1.92
         },
         "XP": {
@@ -990,6 +997,13 @@
             "win_rate": 0.6,
             "avg_pnl_pct": 0.306,
             "total_pnl_pct": 1.53
+        },
+        "VICI": {
+            "trades": 2,
+            "wins": 1,
+            "win_rate": 0.5,
+            "avg_pnl_pct": 0.61,
+            "total_pnl_pct": 1.22
         },
         "HL": {
             "trades": 5,
@@ -1221,13 +1235,6 @@
             "win_rate": 0.5714,
             "avg_pnl_pct": -0.4629,
             "total_pnl_pct": -3.24
-        },
-        "DOW": {
-            "trades": 8,
-            "wins": 5,
-            "win_rate": 0.625,
-            "avg_pnl_pct": -0.4488,
-            "total_pnl_pct": -3.59
         },
         "GDX": {
             "trades": 7,
@@ -1798,9 +1805,9 @@
         }
     },
     "execution_quality": {
-        "avg_price_improvement_pct": 1.0985,
-        "avg_target_capture_pct": -36.3564,
-        "profit_target_count": 485,
-        "stop_loss_count": 301
+        "avg_price_improvement_pct": 1.095,
+        "avg_target_capture_pct": -35.8548,
+        "profit_target_count": 488,
+        "stop_loss_count": 303
     }
 }
